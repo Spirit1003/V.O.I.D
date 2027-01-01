@@ -67,6 +67,7 @@ It is written in TypeScript and React. [MediaPipe](https://developers.google.com
 - The AI service gets a crop of what you picked, the current mode, and names you type or follow. For something that moves, it gets up to two more crops.
 - The databases get the name of the object.
 - On Gemini's free tier, Google may use what you send to improve its products.
+- Films, sounds and some pictures, also in the online demo, are loaded straight from Wikimedia, iNaturalist, Apple, Deezer and similar services, which see your IP address as any website does.
 - Your key stays on the local server. The server has no login, so keep `HOST` on `127.0.0.1`.
 
 ## Known limits

@@ -1,7 +1,7 @@
 import { createReadStream, existsSync, statSync } from 'node:fs'
 import { createServer } from 'node:http'
 import path from 'node:path'
-import { serveApi } from './node-adapter.ts'
+import { pathIn, serveApi } from './node-adapter.ts'
 
 if (existsSync('.env')) process.loadEnvFile('.env')
 
@@ -27,7 +27,9 @@ createServer((req, res) => {
     })
     return
   }
-  const wanted = path.normalize(path.join(root, decodeURIComponent(new URL(req.url!, 'http://localhost').pathname)))
+  const asked = pathIn(req.url)
+  if (asked === null) return void res.writeHead(400).end()
+  const wanted = path.normalize(path.join(root, asked))
   const inside = wanted.startsWith(root + path.sep) && existsSync(wanted) && statSync(wanted).isFile()
   const file = inside ? wanted : path.join(root, 'index.html')
   const immutable = file.includes(`${path.sep}assets${path.sep}`)

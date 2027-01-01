@@ -42,6 +42,7 @@ client: merge by topic → compose facts → detect widgets → score → choose
 - **Four kinds of doubt, never mixed**: source quality (`shared/sources.ts`), how surely a record belongs to the object (`Fact.confidence`), how surely the object was recognised (`Identity.confidence`), age of the data (`Fact.asOf`).
 - **Linked sources** (`LINKED` in `server/retrieve.ts`): asked only when Wikidata holds their number for this exact thing, such as a PubChem number or a film on Commons. Exact, no wasted request, and no category needed.
 - `server/handler.ts` is one fetch-style handler. Vite middleware serves it in development, `server/start.ts` in production.
+- **Only its own page may ask** (`isOwnPage` in `server/node-adapter.ts`): without it, any website open in the same browser could spend the viewer's key.
 - `server/vision/` is model-neutral. `answer.ts` holds the prompt, schema and reader; `gemini.ts` and `claude.ts` are thin adapters behind `VisionService` in `model.ts`.
 - **Second look** (`server/vision/check.ts`): a poor picture, low confidence, or any species triggers a scored contest between names, run beside the first answer. Code decides in `judge`, not the model. A replaced name is sent as an `identity` event with `replaces`, which drops every earlier fact.
 - **No guessing** (`isGuess`, `mustWait`, `survives` in `server/vision/check.ts`): an unclear picture or a low confidence ends in an `unclear` error that says what can be seen. With a poor picture everything is held back until the second look agrees, except an angry or threatening mood.
