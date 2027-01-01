@@ -1,0 +1,515 @@
+{
+ "id": "camera",
+ "label": "Leica M3",
+ "origin": "recorded",
+ "made": "2026-12-30",
+ "identity": {
+  "name": "Leica M3",
+  "category": "object",
+  "kind": "rangefinder camera",
+  "confidence": 0.95,
+  "couldAlsoBe": [
+   "Leica M2"
+  ],
+  "wikipediaTitle": "Leica M3",
+  "searchQuery": "Leica M3",
+  "brand": "Leica"
+ },
+ "facts": [
+  {
+   "topic": "parts",
+   "label": "Parts",
+   "value": {
+    "shape": "parts",
+    "parts": [
+     {
+      "name": "Speed dial",
+      "role": "Sets how long the shutter stays open",
+      "x": 0.385,
+      "y": 0.24
+     },
+     {
+      "name": "Viewfinder",
+      "role": "Shows the frame for the lens in use",
+      "x": 0.752,
+      "y": 0.345
+     },
+     {
+      "name": "Rangefinder window",
+      "role": "Sees from a second angle to measure distance",
+      "x": 0.377,
+      "y": 0.365
+     },
+     {
+      "name": "Lens",
+      "role": "Locks into the mount with a short turn",
+      "x": 0.589,
+      "y": 0.79
+     },
+     {
+      "name": "Self-timer",
+      "role": "Waits before the shutter opens",
+      "x": 0.302,
+      "y": 0.67
+     },
+     {
+      "name": "Frame selector",
+      "role": "Previews the frame of another lens",
+      "x": 0.726,
+      "y": 0.63
+     }
+    ]
+   },
+   "confidence": 0.85
+  },
+  {
+   "topic": "how",
+   "label": "How it works",
+   "value": {
+    "shape": "sequence",
+    "items": [
+     "Two windows see the same thing.",
+     "Turning the lens moves one picture.",
+     "When both line up, it is in focus."
+    ]
+   },
+   "confidence": 0.92
+  },
+  {
+   "topic": "specs",
+   "label": "Key figures",
+   "value": {
+    "shape": "text",
+    "text": "35 mm film, up to 1/1000 s"
+   },
+   "confidence": 0.92
+  },
+  {
+   "topic": "fits",
+   "label": "Works with",
+   "value": {
+    "shape": "text",
+    "text": "Leica M lenses, older ones with an adapter"
+   },
+   "confidence": 0.92
+  },
+  {
+   "topic": "limits",
+   "label": "Limits",
+   "value": {
+    "shape": "text",
+    "text": "No light meter inside"
+   },
+   "confidence": 0.92
+  },
+  {
+   "topic": "care",
+   "label": "Care",
+   "value": {
+    "shape": "text",
+    "text": "Fire the shutter now and then. The slow speeds stick with age."
+   },
+   "confidence": 0.85
+  },
+  {
+   "topic": "hazard",
+   "label": "Hazards",
+   "value": {
+    "shape": "level",
+    "steps": [
+     "Harmless",
+     "Low",
+     "Moderate",
+     "High",
+     "Deadly"
+    ],
+    "at": 0,
+    "tone": "status"
+   },
+   "confidence": 0.9
+  },
+  {
+   "topic": "size",
+   "label": "Size",
+   "value": {
+    "shape": "size",
+    "metres": 0.138,
+    "axis": "length",
+    "across": 0.077
+   },
+   "confidence": 0.85
+  },
+  {
+   "topic": "history",
+   "label": "Its story",
+   "value": {
+    "shape": "text",
+    "text": "Its lens mount from 1954 is still in use."
+   },
+   "confidence": 0.92
+  },
+  {
+   "topic": "culture",
+   "label": "What it means to people",
+   "value": {
+    "shape": "text",
+    "text": "A favourite of reporters, because it is quiet and quick."
+   },
+   "confidence": 0.85
+  },
+  {
+   "topic": "price",
+   "label": "Price",
+   "value": {
+    "shape": "range",
+    "low": 900,
+    "high": 2000,
+    "unit": "USD"
+   },
+   "confidence": 0.5,
+   "detail": "Used, for a working body without a lens. Condition decides."
+  },
+  {
+   "topic": "authenticity",
+   "label": "Is it genuine?",
+   "value": {
+    "shape": "text",
+    "text": "The number on top should start at 700000 or above."
+   },
+   "confidence": 0.85
+  },
+  {
+   "topic": "condition",
+   "label": "Condition",
+   "value": {
+    "shape": "text",
+    "text": "Check the shutter at slow speeds, and for a clear viewfinder."
+   },
+   "confidence": 0.9
+  },
+  {
+   "topic": "collecting",
+   "label": "Rarity",
+   "value": {
+    "shape": "text",
+    "text": "Not rare. Early and black-painted ones are."
+   },
+   "confidence": 0.85
+  },
+  {
+   "topic": "demand",
+   "label": "Demand",
+   "value": {
+    "shape": "text",
+    "text": "Steady, because people still use them"
+   },
+   "confidence": 0.8
+  },
+  {
+   "topic": "form",
+   "label": "Shape and texture",
+   "value": {
+    "shape": "text",
+    "text": "Rounded ends, flat top, three windows"
+   },
+   "confidence": 0.9
+  },
+  {
+   "topic": "technique",
+   "label": "How it is made",
+   "value": {
+    "shape": "text",
+    "text": "Machined brass covers on a cast body, wrapped in textured vulcanite."
+   },
+   "confidence": 0.75
+  },
+  {
+   "topic": "simple",
+   "label": "In plain words",
+   "value": {
+    "shape": "text",
+    "text": "A camera that focuses by lining up two pictures."
+   },
+   "confidence": 0.95
+  },
+  {
+   "topic": "analogy",
+   "label": "Think of it as",
+   "value": {
+    "shape": "text",
+    "text": "It judges distance the way two eyes do."
+   },
+   "confidence": 0.92
+  },
+  {
+   "topic": "myth",
+   "label": "Common mistake",
+   "value": {
+    "shape": "text",
+    "text": "You do not look through the lens, but through a separate window."
+   },
+   "confidence": 0.95
+  },
+  {
+   "topic": "peers",
+   "label": "Alternatives",
+   "confidence": 0.6,
+   "value": {
+    "shape": "peers",
+    "axis": {
+     "label": "price",
+     "unit": "USD",
+     "better": "low"
+    },
+    "peers": [
+     {
+      "name": "Leica M2",
+      "note": "Wider frames, simpler counter",
+      "value": 1200,
+      "wikipediaTitle": "Leica M2",
+      "image": "/sandbox/img/camera-near-0.jpg",
+      "credit": "Wikipedia: Leica M2",
+      "creditUrl": "https://en.wikipedia.org/wiki/Leica_M2"
+     },
+     {
+      "name": "Nikon SP",
+      "note": "Its rival from Japan",
+      "value": 2500,
+      "wikipediaTitle": "Nikon SP",
+      "image": "/sandbox/img/camera-near-1.jpg",
+      "credit": "Wikipedia: Nikon SP",
+      "creditUrl": "https://en.wikipedia.org/wiki/Nikon_SP"
+     },
+     {
+      "name": "Canon 7",
+      "note": "Cheaper, with a light meter",
+      "value": 350,
+      "wikipediaTitle": "Canon 7",
+      "image": "/sandbox/img/camera-near-2.jpg",
+      "credit": "Wikipedia: Canon 7",
+      "creditUrl": "https://en.wikipedia.org/wiki/Canon_7"
+     },
+     {
+      "name": "Voigtländer Bessa",
+      "note": "Newer, takes the same lenses",
+      "value": 700,
+      "wikipediaTitle": "Voigtländer",
+      "image": "/sandbox/img/camera-near-3.jpg",
+      "credit": "Wikipedia: Voigtländer",
+      "creditUrl": "https://en.wikipedia.org/wiki/Voigtl%C3%A4nder"
+     }
+    ]
+   }
+  },
+  {
+   "topic": "summary",
+   "label": "What it is",
+   "value": {
+    "shape": "text",
+    "text": "The Leica M3 is a 35 mm rangefinder camera by Ernst Leitz GmbH (now Leica Camera AG), introduced in 1954."
+   },
+   "detail": "It was a new starting point for Leitz, which until then had only produced screw-mount Leica cameras that were incremental improvements to its original Leica (Ur-Leica). The M3 introduced several features to the Leica, among them the combination of viewfinder and rangefinder in one bright window, like on the Contax II, a bayonet lens mount, and rapid film advance lever.",
+   "source": {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Leica_M3"
+   },
+   "confidence": 0.95,
+   "retrieved": "2026-12-30"
+  },
+  {
+   "topic": "timeline",
+   "label": "Through time",
+   "value": {
+    "shape": "timeline",
+    "moments": [
+     {
+      "year": 1967,
+      "text": "It was the most successful model of the M series, with over 220,000 units sold by the time production of the M3 model ended in 1967.",
+      "source": {
+       "name": "Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Leica_M3"
+      }
+     },
+     {
+      "year": 2009,
+      "text": "The earliest Leica M3 pre-model that was built, sold at auction in 2009 for €72,000.",
+      "source": {
+       "name": "Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Leica_M3"
+      }
+     },
+     {
+      "year": 2014,
+      "text": "It was succeeded by a number of later film M series cameras, including the Leica M-A film camera in 2014.",
+      "source": {
+       "name": "Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Leica_M3"
+      }
+     },
+     {
+      "year": 2019,
+      "text": "In June 2019 a pre series model from 1952/1953 was sold for €360.000 at the 34th Leitz auction in Wetzlar.",
+      "source": {
+       "name": "Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Leica_M3"
+      }
+     }
+    ]
+   },
+   "source": {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Leica_M3"
+   },
+   "confidence": 0.9,
+   "retrieved": "2026-12-30"
+  },
+  {
+   "topic": "maker",
+   "label": "Made by",
+   "value": {
+    "shape": "text",
+    "text": "Leica Camera"
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q15266940"
+   },
+   "confidence": 0.9,
+   "retrieved": "2026-12-30"
+  },
+  {
+   "topic": "since",
+   "label": "Around since",
+   "value": {
+    "shape": "quantity",
+    "amount": 1954,
+    "unit": "year"
+   },
+   "detail": "That is 72 years ago.",
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q15266940"
+   },
+   "confidence": 0.9,
+   "retrieved": "2026-12-30"
+  },
+  {
+   "topic": "timeline",
+   "label": "Through time",
+   "value": {
+    "shape": "timeline",
+    "moments": [
+     {
+      "year": 1954,
+      "text": "First released",
+      "source": {
+       "name": "Wikidata",
+       "url": "https://www.wikidata.org/wiki/Q15266940"
+      }
+     },
+     {
+      "year": 1966,
+      "text": "Discontinued",
+      "source": {
+       "name": "Wikidata",
+       "url": "https://www.wikidata.org/wiki/Q15266940"
+      }
+     }
+    ]
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q15266940"
+   },
+   "confidence": 0.9,
+   "retrieved": "2026-12-30"
+  },
+  {
+   "topic": "related",
+   "label": "Connected to",
+   "value": {
+    "shape": "relations",
+    "items": [
+     {
+      "name": "Leica M",
+      "how": "part of the series"
+     }
+    ]
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q15266940"
+   },
+   "confidence": 0.9,
+   "retrieved": "2026-12-30"
+  },
+  {
+   "topic": "weight",
+   "label": "Weight",
+   "value": {
+    "shape": "quantity",
+    "amount": 580,
+    "unit": "g"
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q15266940"
+   },
+   "confidence": 0.9,
+   "retrieved": "2026-12-30"
+  }
+ ],
+ "views": [
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Leica_M3_mg_3848.jpg/960px-Leica_M3_mg_3848.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Rama, CC BY-SA 2.0 fr",
+   "href": "https://commons.wikimedia.org/wiki/File:Leica_M3_mg_3848.jpg",
+   "caption": "Leica M3 mg 3848",
+   "exact": true
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Leica_M3_mg_3614.jpg/960px-Leica_M3_mg_3614.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Rama, CC BY-SA 2.0 fr",
+   "href": "https://commons.wikimedia.org/wiki/File:Leica_M3_mg_3614.jpg",
+   "caption": "Leica M3 mg 3614",
+   "exact": true
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Leica_M3_chrome_Singlestroke_with_Leica-Meter_M_und_Elmar_f%3D5cm_2%2C8_M39.jpg/960px-Leica_M3_chrome_Singlestroke_with_Leica-Meter_M_und_Elmar_f%3D5cm_2%2C8_M39.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Dnalor 01, CC BY-SA 3.0 at",
+   "href": "https://commons.wikimedia.org/wiki/File:Leica_M3_chrome_Singlestroke_with_Leica-Meter_M_und_Elmar_f%3D5cm_2,8_M39.jpg",
+   "caption": "Leica M3 chrome Singlestroke with Leica-Meter M und Elmar f=5cm 2,8 M39",
+   "exact": true
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Leica_M3_with_35mm_lens.jpg/960px-Leica_M3_with_35mm_lens.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Sebastian Stabinger, CC BY 3.0",
+   "href": "https://commons.wikimedia.org/wiki/File:Leica_M3_with_35mm_lens.jpg",
+   "caption": "\"Leica goggles\" of a 35mm lens. They adapt the 50mm base viewfinder to the viewfield of…",
+   "exact": true
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Leica_M3_mg_3628.jpg/960px-Leica_M3_mg_3628.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Rama, CC BY-SA 2.0 fr",
+   "href": "https://commons.wikimedia.org/wiki/File:Leica_M3_mg_3628.jpg",
+   "caption": "Film type indicator on the rear of the body",
+   "exact": true
+  }
+ ],
+ "figure": {
+  "paths": [
+   "M4 4h3l2-2h6l2 2h3a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2m8 3a5 5 0 0 0-5 5a5 5 0 0 0 5 5a5 5 0 0 0 5-5a5 5 0 0 0-5-5m0 2a3 3 0 0 1 3 3a3 3 0 0 1-3 3a3 3 0 0 1-3-3a3 3 0 0 1 3-3"
+  ],
+  "credit": "Material Design Icons, Apache 2.0",
+  "href": "https://icon-sets.iconify.design/mdi/camera/"
+ },
+ "crop": {
+  "x": 0,
+  "y": 0,
+  "w": 1,
+  "h": 0.565
+ },
+ "photo": "/sandbox/img/camera.jpg",
+ "credit": "Photo: Rama, CC BY-SA 2.0 fr (cropped)",
+ "creditUrl": "https://commons.wikimedia.org/wiki/File:Leica_M3_mg_3848.jpg"
+}

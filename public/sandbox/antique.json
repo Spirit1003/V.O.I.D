@@ -1,0 +1,385 @@
+{
+ "id": "antique",
+ "label": "Penny Black",
+ "origin": "recorded",
+ "made": "2026-12-30",
+ "identity": {
+  "name": "Penny Black",
+  "category": "object",
+  "kind": "postage stamp",
+  "confidence": 0.95,
+  "couldAlsoBe": [
+   "Penny Red"
+  ],
+  "wikipediaTitle": "Penny Black",
+  "searchQuery": "Penny Black"
+ },
+ "facts": [
+  {
+   "topic": "size",
+   "label": "Size",
+   "value": {
+    "shape": "size",
+    "metres": 0.022,
+    "axis": "height",
+    "across": 0.019
+   },
+   "confidence": 0.8
+  },
+  {
+   "topic": "history",
+   "label": "Its story",
+   "value": {
+    "shape": "text",
+    "text": "The first stamp of a public postal system, from May 1840."
+   },
+   "confidence": 0.95
+  },
+  {
+   "topic": "surprise",
+   "label": "Surprising",
+   "value": {
+    "shape": "text",
+    "text": "It is not rare: over a million of 68 million still exist."
+   },
+   "confidence": 0.9
+  },
+  {
+   "topic": "culture",
+   "label": "What it means to people",
+   "value": {
+    "shape": "text",
+    "text": "British stamps still carry no country name, because Britain had them first."
+   },
+   "confidence": 0.93
+  },
+  {
+   "topic": "technique",
+   "label": "How it is made",
+   "value": {
+    "shape": "text",
+    "text": "Engraved in steel, printed in sheets of 240, and cut by hand."
+   },
+   "confidence": 0.92
+  },
+  {
+   "topic": "materials",
+   "label": "Made of",
+   "value": {
+    "shape": "list",
+    "items": [
+     {
+      "name": "Watermarked paper"
+     },
+     {
+      "name": "Black ink"
+     },
+     {
+      "name": "Gum"
+     }
+    ]
+   },
+   "confidence": 0.85
+  },
+  {
+   "topic": "authenticity",
+   "label": "Is it genuine?",
+   "value": {
+    "shape": "text",
+    "text": "Hold it to the light to see a small crown."
+   },
+   "confidence": 0.9
+  },
+  {
+   "topic": "condition",
+   "label": "Condition",
+   "value": {
+    "shape": "text",
+    "text": "Four clear margins count most, then a light cancel."
+   },
+   "confidence": 0.93
+  },
+  {
+   "topic": "price",
+   "label": "Price",
+   "value": {
+    "shape": "range",
+    "low": 50,
+    "high": 400,
+    "unit": "USD"
+   },
+   "confidence": 0.5,
+   "detail": "Used. Unused ones with gum cost thousands."
+  },
+  {
+   "topic": "demand",
+   "label": "Demand",
+   "value": {
+    "shape": "text",
+    "text": "Always wanted"
+   },
+   "confidence": 0.82
+  },
+  {
+   "topic": "collecting",
+   "label": "Rarity",
+   "value": {
+    "shape": "text",
+    "text": "Plate 11 is the scarcest"
+   },
+   "confidence": 0.88
+  },
+  {
+   "topic": "care",
+   "label": "Care",
+   "value": {
+    "shape": "text",
+    "text": "Use tweezers, never fingers, and keep it out of the light."
+   },
+   "confidence": 0.93
+  },
+  {
+   "topic": "style",
+   "label": "Style",
+   "value": {
+    "shape": "text",
+    "text": "Engraved portrait of young Victoria"
+   },
+   "confidence": 0.88
+  },
+  {
+   "topic": "influences",
+   "label": "Influences",
+   "value": {
+    "shape": "text",
+    "text": "Within a few years, countries around the world copied the idea."
+   },
+   "confidence": 0.88
+  },
+  {
+   "topic": "simple",
+   "label": "In plain words",
+   "value": {
+    "shape": "text",
+    "text": "The first sticker that proved you had paid for a letter."
+   },
+   "confidence": 0.95
+  },
+  {
+   "topic": "myth",
+   "label": "Common mistake",
+   "value": {
+    "shape": "text",
+    "text": "Old does not mean priceless. Damaged ones are cheap."
+   },
+   "confidence": 0.8
+  },
+  {
+   "topic": "peers",
+   "label": "Alternatives",
+   "confidence": 0.6,
+   "value": {
+    "shape": "peers",
+    "axis": {
+     "label": "price",
+     "unit": "USD",
+     "better": "low"
+    },
+    "peers": [
+     {
+      "name": "Penny Red",
+      "note": "Its successor, easier to cancel",
+      "value": 5,
+      "wikipediaTitle": "Penny Red",
+      "image": "/sandbox/img/antique-near-0.jpg",
+      "credit": "Wikipedia: Penny Red",
+      "creditUrl": "https://en.wikipedia.org/wiki/Penny_Red"
+     },
+     {
+      "name": "Two penny blue",
+      "note": "Issued days later, for heavier letters",
+      "value": 200,
+      "wikipediaTitle": "Two penny blue",
+      "image": "/sandbox/img/antique-near-1.jpg",
+      "credit": "Wikipedia: Two Penny Blue",
+      "creditUrl": "https://en.wikipedia.org/wiki/Two_Penny_Blue"
+     },
+     {
+      "name": "Basel Dove",
+      "note": "The first in several colours",
+      "value": 9000,
+      "wikipediaTitle": "Basel Dove",
+      "image": "/sandbox/img/antique-near-2.jpg",
+      "credit": "Wikipedia: Basel Dove",
+      "creditUrl": "https://en.wikipedia.org/wiki/Basel_Dove"
+     }
+    ]
+   }
+  },
+  {
+   "topic": "summary",
+   "label": "What it is",
+   "value": {
+    "shape": "text",
+    "text": "The Penny Black was the world's first adhesive postage stamp used in a public postal system."
+   },
+   "detail": "It was first issued in the United Kingdom on 1 May 1840 but was not valid for use until 6 May. The stamp features a profile of 21-year-old Queen Victoria.",
+   "source": {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Penny_Black"
+   },
+   "confidence": 0.95,
+   "retrieved": "2026-12-30"
+  },
+  {
+   "topic": "timeline",
+   "label": "Through time",
+   "value": {
+    "shape": "timeline",
+    "moments": [
+     {
+      "year": 1837,
+      "text": "In 1837, British postal rates were high, complex, and anomalous.",
+      "source": {
+       "name": "Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Penny_Black"
+      }
+     },
+     {
+      "year": 1840,
+      "text": "It was first issued in the United Kingdom on 1 May 1840 but was not valid for use until 6 May.",
+      "source": {
+       "name": "Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Penny_Black"
+      }
+     }
+    ]
+   },
+   "source": {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Penny_Black"
+   },
+   "confidence": 0.9,
+   "retrieved": "2026-12-30"
+  },
+  {
+   "topic": "maker",
+   "label": "Designed by",
+   "value": {
+    "shape": "text",
+    "text": "Rowland Hill"
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q107701"
+   },
+   "confidence": 0.9,
+   "retrieved": "2026-12-30"
+  },
+  {
+   "topic": "origin",
+   "label": "From",
+   "value": {
+    "shape": "text",
+    "text": "United Kingdom of Great Britain and Ireland"
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q107701"
+   },
+   "confidence": 0.9,
+   "retrieved": "2026-12-30"
+  },
+  {
+   "topic": "since",
+   "label": "Around since",
+   "value": {
+    "shape": "quantity",
+    "amount": 1840,
+    "unit": "year"
+   },
+   "detail": "That is 186 years ago.",
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q107701"
+   },
+   "confidence": 0.9,
+   "retrieved": "2026-12-30"
+  },
+  {
+   "topic": "timeline",
+   "label": "Through time",
+   "value": {
+    "shape": "timeline",
+    "moments": [
+     {
+      "year": 1840,
+      "text": "First released",
+      "source": {
+       "name": "Wikidata",
+       "url": "https://www.wikidata.org/wiki/Q107701"
+      }
+     }
+    ]
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q107701"
+   },
+   "confidence": 0.9,
+   "retrieved": "2026-12-30"
+  },
+  {
+   "topic": "related",
+   "label": "Connected to",
+   "value": {
+    "shape": "relations",
+    "items": [
+     {
+      "name": "Penny Red",
+      "how": "followed by"
+     }
+    ]
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q107701"
+   },
+   "confidence": 0.9,
+   "retrieved": "2026-12-30"
+  }
+ ],
+ "views": [
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Vol_III_pg_023_%28cropped%29.jpg/960px-Vol_III_pg_023_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Royal Mail; portrait engraving by Charles and Frederick Heat, Public domain",
+   "href": "https://commons.wikimedia.org/wiki/File:Vol_III_pg_023_(cropped).jpg",
+   "caption": "Large mint block of the Penny Black",
+   "exact": true
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Perkins_D_cylinder_printing_press_in_the_British_Library.jpg/960px-Perkins_D_cylinder_printing_press_in_the_British_Library.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "takomabibelot, CC BY 2.0",
+   "href": "https://commons.wikimedia.org/wiki/File:Perkins_D_cylinder_printing_press_in_the_British_Library.jpg",
+   "caption": "The Jacob Perkins' press, which printed the Penny Black and the 2d Blue, in the British…",
+   "exact": true
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Penny_Black_Block_of_six.jpeg/960px-Penny_Black_Block_of_six.jpeg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "General Post Office, Public domain",
+   "href": "https://commons.wikimedia.org/wiki/File:Penny_Black_Block_of_six.jpeg",
+   "caption": "A mint block of six, plate 11",
+   "exact": true
+  }
+ ],
+ "figure": {
+  "paths": [
+   "M2 2v3.5c1.1 0 2 1.12 2 2.5s-.9 2.5-2 2.5v3c1.1 0 2 1.12 2 2.5s-.9 2.5-2 2.5V22h3.5c0-1.1 1.12-2 2.5-2s2.5.9 2.5 2h3c0-1.1 1.12-2 2.5-2s2.5.9 2.5 2H22v-3.5c-1.1 0-2-1.12-2-2.5s.9-2.5 2-2.5v-3c-1.1 0-2-1.12-2-2.5s.9-2.5 2-2.5V2h-3.5c0 1.1-1.12 2-2.5 2s-2.5-.9-2.5-2h-3c0 1.1-1.12 2-2.5 2s-2.5-.9-2.5-2zm4 4h12v12H6zm3 1a2 2 0 0 0-2 2a2 2 0 0 0 2 2a2 2 0 0 0 2-2a2 2 0 0 0-2-2m8 3l-3 3l-2-1l-5 5h10z"
+  ],
+  "credit": "Material Design Icons, Apache 2.0",
+  "href": "https://icon-sets.iconify.design/mdi/postage-stamp/"
+ },
+ "photo": "/sandbox/img/antique.jpg",
+ "credit": "Photo: General Post Office of the United Kingdom of Great Britain a, Public domain",
+ "creditUrl": "https://commons.wikimedia.org/wiki/File:Penny_black.jpg"
+}

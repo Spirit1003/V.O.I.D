@@ -1,0 +1,897 @@
+{
+ "id": "nutella",
+ "label": "Nutella jar",
+ "photo": "/demo/nutella.jpg",
+ "credit": "Photo: -donald-, CC BY-SA 3.0",
+ "creditUrl": "https://commons.wikimedia.org/wiki/File:Nutella_ak.jpg",
+ "target": {
+  "x": 0.335,
+  "y": 0.04,
+  "w": 0.215,
+  "h": 0.44
+ },
+ "events": [
+  {
+   "t": "identity",
+   "identity": {
+    "name": "Nutella",
+    "category": "product",
+    "aisle": "food",
+    "kind": "hazelnut cocoa spread",
+    "brand": "Ferrero",
+    "confidence": 0.99,
+    "couldAlsoBe": [],
+    "wikipediaTitle": "Nutella",
+    "searchQuery": "Nutella"
+   },
+   "ms": 650
+  },
+  {
+   "t": "source",
+   "id": "wikipedia",
+   "name": "Wikipedia",
+   "gives": "What it is",
+   "state": "working",
+   "ms": 670
+  },
+  {
+   "t": "source",
+   "id": "wikidata",
+   "name": "Wikidata",
+   "gives": "Maker, dates, materials, size",
+   "state": "working",
+   "ms": 670
+  },
+  {
+   "t": "source",
+   "id": "commons",
+   "name": "Wikimedia Commons",
+   "gives": "More pictures of it",
+   "state": "working",
+   "ms": 670
+  },
+  {
+   "t": "source",
+   "id": "openfoodfacts",
+   "name": "Open Food Facts",
+   "gives": "Ingredients, nutrition, alternatives",
+   "state": "working",
+   "ms": 670
+  },
+  {
+   "t": "source",
+   "id": "upcitemdb",
+   "name": "UPCitemdb",
+   "gives": "Prices",
+   "state": "working",
+   "ms": 670
+  },
+  {
+   "t": "facts",
+   "facts": [
+    {
+     "topic": "care",
+     "label": "Care",
+     "value": {
+      "shape": "text",
+      "text": "Keep it at room temperature. It hardens in the fridge."
+     },
+     "confidence": 0.9
+    }
+   ],
+   "ms": 950
+  },
+  {
+   "t": "facts",
+   "facts": [
+    {
+     "topic": "history",
+     "label": "Its story",
+     "value": {
+      "shape": "text",
+      "text": "It took the name Nutella in 1964."
+     },
+     "confidence": 0.92
+    }
+   ],
+   "ms": 1010
+  },
+  {
+   "t": "facts",
+   "facts": [
+    {
+     "topic": "surprise",
+     "label": "Surprising",
+     "value": {
+      "shape": "text",
+      "text": "A fan started World Nutella Day in 2007."
+     },
+     "confidence": 0.88
+    }
+   ],
+   "ms": 1070
+  },
+  {
+   "t": "facts",
+   "facts": [
+    {
+     "topic": "culture",
+     "label": "What it means to people",
+     "value": {
+      "shape": "text",
+      "text": "A breakfast habit across Europe, and one of Italy’s best-known foods abroad."
+     },
+     "confidence": 0.88
+    }
+   ],
+   "ms": 1130
+  },
+  {
+   "t": "facts",
+   "facts": [
+    {
+     "topic": "price",
+     "label": "Asking price",
+     "value": {
+      "shape": "quantity",
+      "amount": 4.99,
+      "unit": "USD"
+     },
+     "detail": "From 4 listings at CVS, Walgreens, Target. Last seen December 2026.",
+     "source": {
+      "name": "UPCitemdb",
+      "url": "https://www.upcitemdb.com/query?s=Nutella&type=2"
+     },
+     "confidence": 0.85,
+     "asOf": "2026-12-28",
+     "retrieved": "2026-12-29"
+    }
+   ],
+   "ms": 1170
+  },
+  {
+   "t": "facts",
+   "facts": [
+    {
+     "topic": "origin",
+     "label": "From",
+     "value": {
+      "shape": "text",
+      "text": "Alba, in the Piedmont region of Italy"
+     },
+     "confidence": 0.85
+    }
+   ],
+   "ms": 1190
+  },
+  {
+   "t": "facts",
+   "facts": [
+    {
+     "topic": "form",
+     "label": "Shape and texture",
+     "value": {
+      "shape": "text",
+      "text": "Rounded jar, white lid, red name"
+     },
+     "confidence": 0.88
+    }
+   ],
+   "ms": 1250
+  },
+  {
+   "t": "facts",
+   "facts": [
+    {
+     "topic": "technique",
+     "label": "How it is made",
+     "value": {
+      "shape": "text",
+      "text": "Ground roasted hazelnuts, mixed with sugar, palm oil, cocoa and milk powder."
+     },
+     "confidence": 0.85
+    }
+   ],
+   "ms": 1310
+  },
+  {
+   "t": "source",
+   "id": "upcitemdb",
+   "name": "UPCitemdb",
+   "gives": "Prices",
+   "state": "ok",
+   "ms": 1340
+  },
+  {
+   "t": "facts",
+   "facts": [
+    {
+     "topic": "influences",
+     "label": "Influences",
+     "value": {
+      "shape": "text",
+      "text": "Descends from gianduja, the chocolate and hazelnut paste of Turin."
+     },
+     "confidence": 0.92
+    }
+   ],
+   "ms": 1370
+  },
+  {
+   "t": "facts",
+   "facts": [
+    {
+     "topic": "remake",
+     "label": "Make your own",
+     "value": {
+      "shape": "sequence",
+      "items": [
+       "Roast 200 g of hazelnuts, then rub off the skins.",
+       "Blend until they turn liquid, about 8 minutes.",
+       "Blend in 80 g of sugar and 25 g of cocoa."
+      ]
+     },
+     "confidence": 0.88
+    }
+   ],
+   "ms": 1430
+  },
+  {
+   "t": "facts",
+   "facts": [
+    {
+     "topic": "how",
+     "label": "How it works",
+     "value": {
+      "shape": "text",
+      "text": "Palm oil is solid at room temperature, so the spread stays thick."
+     },
+     "confidence": 0.85
+    }
+   ],
+   "ms": 1490
+  },
+  {
+   "t": "facts",
+   "facts": [
+    {
+     "topic": "summary",
+     "label": "What it is",
+     "value": {
+      "shape": "text",
+      "text": "Nutella is an Italian brand of sweetened hazelnut cocoa spread."
+     },
+     "detail": "Nutella is manufactured by the Italian company Ferrero and was introduced in 1964, although the first iteration dates to 1963.",
+     "source": {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Nutella"
+     },
+     "confidence": 0.95,
+     "retrieved": "2026-12-30"
+    },
+    {
+     "topic": "timeline",
+     "label": "Through time",
+     "value": {
+      "shape": "timeline",
+      "moments": [
+       {
+        "year": 1964,
+        "text": "Nutella is manufactured by the Italian company Ferrero and was introduced in 1964, although the first iteration dates to 1963.",
+        "source": {
+         "name": "Wikipedia",
+         "url": "https://en.wikipedia.org/wiki/Nutella"
+        }
+       }
+      ]
+     },
+     "source": {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Nutella"
+     },
+     "confidence": 0.9,
+     "retrieved": "2026-12-30"
+    }
+   ],
+   "ms": 1510
+  },
+  {
+   "t": "facts",
+   "facts": [
+    {
+     "topic": "limits",
+     "label": "Limits",
+     "value": {
+      "shape": "text",
+      "text": "Hardens in the fridge"
+     },
+     "confidence": 0.6
+    }
+   ],
+   "ms": 1550
+  },
+  {
+   "t": "facts",
+   "facts": [
+    {
+     "topic": "authenticity",
+     "label": "Is it genuine?",
+     "value": {
+      "shape": "text",
+      "text": "Labels differ by country, so an imported jar can still be genuine."
+     },
+     "confidence": 0.75
+    }
+   ],
+   "ms": 1610
+  },
+  {
+   "t": "facts",
+   "facts": [
+    {
+     "topic": "condition",
+     "label": "Condition",
+     "value": {
+      "shape": "text",
+      "text": "Check the date, and that the seal under the lid is unbroken."
+     },
+     "confidence": 0.9
+    }
+   ],
+   "ms": 1670
+  },
+  {
+   "t": "source",
+   "id": "wikipedia",
+   "name": "Wikipedia",
+   "gives": "What it is",
+   "state": "ok",
+   "ms": 1680
+  },
+  {
+   "t": "facts",
+   "facts": [
+    {
+     "topic": "collecting",
+     "label": "Rarity",
+     "value": {
+      "shape": "text",
+      "text": "Common. People keep limited and personalised jars."
+     },
+     "confidence": 0.75
+    }
+   ],
+   "ms": 1730
+  },
+  {
+   "t": "facts",
+   "facts": [
+    {
+     "topic": "demand",
+     "label": "Demand",
+     "value": {
+      "shape": "text",
+      "text": "No resale value"
+     },
+     "confidence": 0.8
+    }
+   ],
+   "ms": 1790
+  },
+  {
+   "t": "facts",
+   "facts": [
+    {
+     "topic": "ingredients",
+     "label": "Ingredients",
+     "value": {
+      "shape": "list",
+      "items": [
+       {
+        "name": "Sugar"
+       },
+       {
+        "name": "Palm oil"
+       },
+       {
+        "name": "Hazelnuts"
+       },
+       {
+        "name": "Skim milk"
+       },
+       {
+        "name": "Cocoa"
+       },
+       {
+        "name": "Lecithin"
+       },
+       {
+        "name": "Vanillin"
+       }
+      ]
+     },
+     "detail": "Listed by weight, most first.",
+     "source": {
+      "name": "Open Food Facts",
+      "url": "https://world.openfoodfacts.org/product/0009800895007"
+     },
+     "confidence": 0.9,
+     "retrieved": "2026-12-29"
+    },
+    {
+     "topic": "allergens",
+     "label": "Allergens",
+     "value": {
+      "shape": "list",
+      "items": [
+       {
+        "name": "Milk"
+       },
+       {
+        "name": "Nuts"
+       },
+       {
+        "name": "Soybeans"
+       }
+      ]
+     },
+     "source": {
+      "name": "Open Food Facts",
+      "url": "https://world.openfoodfacts.org/product/0009800895007"
+     },
+     "confidence": 0.9,
+     "retrieved": "2026-12-29"
+    },
+    {
+     "topic": "nutrition",
+     "label": "Nutri-Score",
+     "value": {
+      "shape": "level",
+      "steps": [
+       "A",
+       "B",
+       "C",
+       "D",
+       "E"
+      ],
+      "at": 4,
+      "tone": "status"
+     },
+     "detail": "A is the best nutritional quality for its kind, E the poorest.",
+     "source": {
+      "name": "Open Food Facts",
+      "url": "https://world.openfoodfacts.org/product/0009800895007"
+     },
+     "confidence": 0.9,
+     "retrieved": "2026-12-29"
+    },
+    {
+     "topic": "processing",
+     "label": "Processing",
+     "value": {
+      "shape": "level",
+      "steps": [
+       "Unprocessed",
+       "Kitchen ingredient",
+       "Processed",
+       "Ultra-processed"
+      ],
+      "at": 3,
+      "tone": "neutral"
+     },
+     "detail": "NOVA classification of how far food is from its original form.",
+     "source": {
+      "name": "Open Food Facts",
+      "url": "https://world.openfoodfacts.org/product/0009800895007"
+     },
+     "confidence": 0.9,
+     "retrieved": "2026-12-29"
+    },
+    {
+     "topic": "sugar",
+     "label": "Sugar per 100 g",
+     "value": {
+      "shape": "quantity",
+      "amount": 56.8,
+      "unit": "g"
+     },
+     "detail": "About 14 teaspoons in every 100 g.",
+     "source": {
+      "name": "Open Food Facts",
+      "url": "https://world.openfoodfacts.org/product/0009800895007"
+     },
+     "confidence": 0.9,
+     "retrieved": "2026-12-29"
+    },
+    {
+     "topic": "energy",
+     "label": "Energy per 100 g",
+     "value": {
+      "shape": "quantity",
+      "amount": 540,
+      "unit": "kcal"
+     },
+     "source": {
+      "name": "Open Food Facts",
+      "url": "https://world.openfoodfacts.org/product/0009800895007"
+     },
+     "confidence": 0.9,
+     "retrieved": "2026-12-29"
+    },
+    {
+     "topic": "nutrients",
+     "label": "In 100 g",
+     "value": {
+      "shape": "bars",
+      "bars": [
+       {
+        "name": "Fat",
+        "amount": 29.73,
+        "unit": "g",
+        "low": 3,
+        "high": 17.5
+       },
+       {
+        "name": "Saturated fat",
+        "amount": 10.8,
+        "unit": "g",
+        "low": 1.5,
+        "high": 5
+       },
+       {
+        "name": "Sugar",
+        "amount": 56.76,
+        "unit": "g",
+        "low": 5,
+        "high": 22.5
+       },
+       {
+        "name": "Salt",
+        "amount": 0.1,
+        "unit": "g",
+        "low": 0.3,
+        "high": 1.5
+       }
+      ],
+      "basis": "per 100 g"
+     },
+     "detail": "Low, medium and high follow the limits of the UK Food Standards Agency for labels on the front of packs.",
+     "source": {
+      "name": "Open Food Facts",
+      "url": "https://world.openfoodfacts.org/product/0009800895007"
+     },
+     "confidence": 0.9,
+     "retrieved": "2026-12-29"
+    },
+    {
+     "topic": "peers",
+     "label": "On the same shelf",
+     "confidence": 0.85,
+     "value": {
+      "shape": "peers",
+      "axis": {
+       "topic": "sugar",
+       "label": "sugar",
+       "unit": "g",
+       "better": "low"
+      },
+      "self": 56.8,
+      "peers": [
+       {
+        "name": "Rigoni di asiago Nocciolata",
+        "image": "/demo/img/nutella-peer-0.jpg",
+        "value": 51,
+        "code": "8052575090230",
+        "url": "https://world.openfoodfacts.org/product/8052575090230"
+       },
+       {
+        "name": "Bonne maman Pâte à tartiner noisettes et cacao",
+        "image": "/demo/img/nutella-peer-1.jpg",
+        "value": 51,
+        "code": "3608580065340",
+        "url": "https://world.openfoodfacts.org/product/3608580065340"
+       },
+       {
+        "name": "Lucien georgelin Pâte à tartiner aux noisettes francaises et cacao",
+        "image": "/demo/img/nutella-peer-2.jpg",
+        "value": 55,
+        "code": "3330720237361",
+        "url": "https://world.openfoodfacts.org/product/3330720237361"
+       },
+       {
+        "name": "Funkie La pâte à tartiner cacao noisette",
+        "image": "/demo/img/nutella-peer-3.jpg",
+        "value": 30,
+        "code": "3770008009653",
+        "url": "https://world.openfoodfacts.org/product/3770008009653"
+       },
+       {
+        "name": "Jardin bio etic Pâte à tartiner Chocolat Noisette",
+        "image": "/demo/img/nutella-peer-4.jpg",
+        "value": 52,
+        "code": "3478820023184",
+        "url": "https://world.openfoodfacts.org/product/3478820023184"
+       },
+       {
+        "name": "Carrefour bio Pâte à tartiner",
+        "image": "/demo/img/nutella-peer-5.jpg",
+        "value": 58,
+        "code": "3560071507480",
+        "url": "https://world.openfoodfacts.org/product/3560071507480"
+       }
+      ]
+     },
+     "source": {
+      "name": "Open Food Facts",
+      "url": "https://world.openfoodfacts.org/product/0009800895007"
+     },
+     "retrieved": "2026-12-29"
+    }
+   ],
+   "ms": 1850
+  },
+  {
+   "t": "facts",
+   "facts": [
+    {
+     "topic": "simple",
+     "label": "In plain words",
+     "value": {
+      "shape": "text",
+      "text": "A sweet spread of mostly sugar and palm oil, with some hazelnut."
+     },
+     "confidence": 0.95
+    }
+   ],
+   "ms": 1850
+  },
+  {
+   "t": "facts",
+   "facts": [
+    {
+     "topic": "analogy",
+     "label": "Think of it as",
+     "value": {
+      "shape": "text",
+      "text": "A jar more than half full of sugar"
+     },
+     "confidence": 0.9
+    }
+   ],
+   "ms": 1910
+  },
+  {
+   "t": "facts",
+   "facts": [
+    {
+     "topic": "myth",
+     "label": "Common mistake",
+     "value": {
+      "shape": "text",
+      "text": "Not really a chocolate spread: it holds more hazelnut than cocoa."
+     },
+     "confidence": 0.9
+    }
+   ],
+   "ms": 1970
+  },
+  {
+   "t": "source",
+   "id": "openfoodfacts",
+   "name": "Open Food Facts",
+   "gives": "Ingredients, nutrition, alternatives",
+   "state": "ok",
+   "ms": 2020
+  },
+  {
+   "t": "facts",
+   "facts": [
+    {
+     "topic": "question",
+     "label": "Ask them",
+     "value": {
+      "shape": "text",
+      "text": "Why does the oil not float up?"
+     },
+     "confidence": 0.88,
+     "detail": "Palm oil is solid at room temperature, so it holds everything together."
+    }
+   ],
+   "ms": 2030
+  },
+  {
+   "t": "facts",
+   "facts": [
+    {
+     "topic": "use",
+     "label": "Used for",
+     "value": {
+      "shape": "text",
+      "text": "On bread, on pancakes, as a filling"
+     },
+     "confidence": 0.9
+    }
+   ],
+   "ms": 2090
+  },
+  {
+   "t": "facts",
+   "facts": [
+    {
+     "topic": "maker",
+     "label": "Made by",
+     "value": {
+      "shape": "text",
+      "text": "Ferrero SpA"
+     },
+     "source": {
+      "name": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q212193"
+     },
+     "confidence": 0.9,
+     "retrieved": "2026-12-29"
+    },
+    {
+     "topic": "materials",
+     "label": "Made of",
+     "value": {
+      "shape": "list",
+      "items": [
+       {
+        "name": "Palm oil"
+       },
+       {
+        "name": "Sugar"
+       },
+       {
+        "name": "Hazelnut"
+       },
+       {
+        "name": "Cocoa powder"
+       },
+       {
+        "name": "Milk"
+       },
+       {
+        "name": "Lecithin"
+       }
+      ]
+     },
+     "source": {
+      "name": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q212193"
+     },
+     "confidence": 0.9,
+     "retrieved": "2026-12-29"
+    },
+    {
+     "topic": "origin",
+     "label": "From",
+     "value": {
+      "shape": "text",
+      "text": "Italy"
+     },
+     "source": {
+      "name": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q212193"
+     },
+     "confidence": 0.9,
+     "retrieved": "2026-12-29"
+    },
+    {
+     "topic": "since",
+     "label": "Around since",
+     "value": {
+      "shape": "quantity",
+      "amount": 1964,
+      "unit": "year"
+     },
+     "detail": "That is 62 years ago.",
+     "source": {
+      "name": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q212193"
+     },
+     "confidence": 0.9,
+     "retrieved": "2026-12-29"
+    },
+    {
+     "topic": "timeline",
+     "label": "Through time",
+     "value": {
+      "shape": "timeline",
+      "moments": [
+       {
+        "year": 1964,
+        "text": "Created",
+        "source": {
+         "name": "Wikidata",
+         "url": "https://www.wikidata.org/wiki/Q212193"
+        }
+       }
+      ]
+     },
+     "source": {
+      "name": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q212193"
+     },
+     "confidence": 0.9,
+     "retrieved": "2026-12-29"
+    },
+    {
+     "topic": "related",
+     "label": "Connected to",
+     "value": {
+      "shape": "relations",
+      "items": [
+       {
+        "name": "Ferrero SpA",
+        "how": "owned by"
+       }
+      ]
+     },
+     "source": {
+      "name": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q212193"
+     },
+     "confidence": 0.9,
+     "retrieved": "2026-12-29"
+    }
+   ],
+   "ms": 2190
+  },
+  {
+   "t": "source",
+   "id": "wikidata",
+   "name": "Wikidata",
+   "gives": "Maker, dates, materials, size",
+   "state": "ok",
+   "ms": 2360
+  },
+  {
+   "t": "views",
+   "views": [
+    {
+     "src": "/demo/img/nutella-view-0.jpg",
+     "credit": "Janine from South Korea, United States, CC BY 2.0",
+     "href": "https://commons.wikimedia.org/wiki/File:Nutella_for_breakfast_-_Flickr_-_love.jsc.jpg",
+     "caption": "Nutella for breakfast - Flickr - love.jsc",
+     "exact": true
+    },
+    {
+     "src": "/demo/img/nutella-view-1.jpg",
+     "credit": "-donald-, CC BY-SA 3.0",
+     "href": "https://commons.wikimedia.org/wiki/File:Nutella_ak.jpg",
+     "caption": "Nutella is often advertised along with milk and hazelnuts, although these ingredients…",
+     "exact": true
+    },
+    {
+     "src": "/demo/img/nutella-view-2.jpg",
+     "credit": "Raysonho @ Open Grid Scheduler / Grid Engine, CC0",
+     "href": "https://commons.wikimedia.org/wiki/File:NutellaCafe.jpg",
+     "caption": "A Nutella café in Ontario, 2016",
+     "exact": true
+    },
+    {
+     "src": "/demo/img/nutella-view-3.jpg",
+     "credit": "Buiobuione, CC BY-SA 4.0",
+     "href": "https://commons.wikimedia.org/wiki/File:Nutella_Ferrero_Buiobuione.jpg",
+     "caption": "Nutella B-Ready at a Pisiffik in Ilulissat, Greenland",
+     "exact": true
+    }
+   ],
+   "ms": 2530
+  },
+  {
+   "t": "source",
+   "id": "commons",
+   "name": "Wikimedia Commons",
+   "gives": "More pictures of it",
+   "state": "ok",
+   "ms": 2700
+  },
+  {
+   "t": "done",
+   "ms": 2750
+  }
+ ]
+}

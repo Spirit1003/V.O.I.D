@@ -1,0 +1,898 @@
+{
+ "id": "fox",
+ "label": "Red fox",
+ "photo": "/demo/fox.jpg",
+ "credit": "Photo: public domain, via Wikimedia Commons",
+ "creditUrl": "https://commons.wikimedia.org/wiki/File:Vulpes_vulpes_standing_in_snow.jpg",
+ "target": {
+  "x": 0.11,
+  "y": 0.14,
+  "w": 0.8,
+  "h": 0.81
+ },
+ "events": [
+  {
+   "t": "identity",
+   "identity": {
+    "name": "Red fox",
+    "category": "animal",
+    "kind": "wild canid",
+    "confidence": 0.98,
+    "couldAlsoBe": [
+     "Grey fox"
+    ],
+    "scientificName": "Vulpes vulpes",
+    "wikipediaTitle": "Red fox",
+    "searchQuery": "red fox"
+   },
+   "ms": 650
+  },
+  {
+   "t": "source",
+   "id": "wikipedia",
+   "name": "Wikipedia",
+   "gives": "What it is",
+   "state": "working",
+   "ms": 670
+  },
+  {
+   "t": "source",
+   "id": "wikidata",
+   "name": "Wikidata",
+   "gives": "Maker, dates, materials, size",
+   "state": "working",
+   "ms": 670
+  },
+  {
+   "t": "source",
+   "id": "commons",
+   "name": "Wikimedia Commons",
+   "gives": "More pictures of it",
+   "state": "working",
+   "ms": 670
+  },
+  {
+   "t": "source",
+   "id": "gbif",
+   "name": "GBIF",
+   "gives": "Where it lives, conservation",
+   "state": "working",
+   "ms": 670
+  },
+  {
+   "t": "source",
+   "id": "inaturalist",
+   "name": "iNaturalist",
+   "gives": "Family tree, photos",
+   "state": "working",
+   "ms": 670
+  },
+  {
+   "t": "source",
+   "id": "commons-film",
+   "name": "Wikimedia Commons",
+   "gives": "Film",
+   "state": "working",
+   "ms": 670
+  },
+  {
+   "t": "source",
+   "id": "commons-sound",
+   "name": "Wikimedia Commons",
+   "gives": "Sound",
+   "state": "working",
+   "ms": 670
+  },
+  {
+   "t": "facts",
+   "facts": [
+    {
+     "topic": "danger",
+     "label": "Danger to people",
+     "value": {
+      "shape": "level",
+      "steps": [
+       "Harmless",
+       "Low",
+       "Moderate",
+       "High",
+       "Deadly"
+      ],
+      "at": 1,
+      "tone": "status"
+     },
+     "confidence": 0.9,
+     "detail": "Shy of people and very rarely bites. It can carry rabies in some regions, so leave alone one that seems tame."
+    }
+   ],
+   "ms": 950
+  },
+  {
+   "t": "facts",
+   "facts": [
+    {
+     "topic": "diet",
+     "label": "Eats",
+     "value": {
+      "shape": "list",
+      "items": [
+       {
+        "name": "Voles and mice"
+       },
+       {
+        "name": "Rabbits"
+       },
+       {
+        "name": "Birds"
+       },
+       {
+        "name": "Insects"
+       },
+       {
+        "name": "Fruit"
+       }
+      ]
+     },
+     "confidence": 0.92
+    }
+   ],
+   "ms": 1010
+  },
+  {
+   "t": "facts",
+   "facts": [
+    {
+     "topic": "behaviour",
+     "label": "Behaviour",
+     "value": {
+      "shape": "text",
+      "text": "Hunts by ear, then dives on mice hidden under the snow."
+     },
+     "confidence": 0.9
+    }
+   ],
+   "ms": 1070
+  },
+  {
+   "t": "facts",
+   "facts": [
+    {
+     "topic": "history",
+     "label": "Its story",
+     "value": {
+      "shape": "text",
+      "text": "Taken to Australia in the 1800s, where it threatens native animals."
+     },
+     "confidence": 0.9
+    }
+   ],
+   "ms": 1130
+  },
+  {
+   "t": "facts",
+   "facts": [
+    {
+     "topic": "summary",
+     "label": "What it is",
+     "value": {
+      "shape": "text",
+      "text": "The red fox (Vulpes vulpes) is the largest of the true foxes, and the most widely distributed member of the order Carnivora."
+     },
+     "detail": "It is present across the entire Northern Hemisphere, including most of Europe, Asia, and North America, as well as parts of North Africa. Its range has expanded alongside human settlement, with the species having been introduced into Australia, where it preys on native small and medium-sized rodents and marsupials.",
+     "source": {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Red_fox"
+     },
+     "confidence": 0.95,
+     "retrieved": "2026-12-30"
+    }
+   ],
+   "ms": 1170
+  },
+  {
+   "t": "facts",
+   "facts": [
+    {
+     "topic": "surprise",
+     "label": "Surprising",
+     "value": {
+      "shape": "text",
+      "text": "It may aim its jumps by the Earth’s magnetic field."
+     },
+     "confidence": 0.75
+    }
+   ],
+   "ms": 1190
+  },
+  {
+   "t": "facts",
+   "facts": [
+    {
+     "topic": "culture",
+     "label": "What it means to people",
+     "value": {
+      "shape": "text",
+      "text": "The trickster of folklore, from Reynard in Europe to Japan’s kitsune."
+     },
+     "confidence": 0.92
+    }
+   ],
+   "ms": 1250
+  },
+  {
+   "t": "facts",
+   "facts": [
+    {
+     "topic": "encounter",
+     "label": "Good to know",
+     "value": {
+      "shape": "text",
+      "text": "Keep your distance, never feed it, and keep dogs leashed."
+     },
+     "confidence": 0.92
+    }
+   ],
+   "ms": 1310
+  },
+  {
+   "t": "source",
+   "id": "wikipedia",
+   "name": "Wikipedia",
+   "gives": "What it is",
+   "state": "ok",
+   "ms": 1340
+  },
+  {
+   "t": "facts",
+   "facts": [
+    {
+     "topic": "form",
+     "label": "Shape and texture",
+     "value": {
+      "shape": "text",
+      "text": "Pointed muzzle, tall ears, white-tipped tail"
+     },
+     "confidence": 0.95
+    }
+   ],
+   "ms": 1370
+  },
+  {
+   "t": "facts",
+   "facts": [
+    {
+     "topic": "influences",
+     "label": "Influences",
+     "value": {
+      "shape": "text",
+      "text": "It has stood for cunning in stories since the fables of Aesop."
+     },
+     "confidence": 0.9
+    }
+   ],
+   "ms": 1430
+  },
+  {
+   "t": "facts",
+   "facts": [
+    {
+     "topic": "style",
+     "label": "Style",
+     "value": {
+      "shape": "text",
+      "text": "Orange, white and black"
+     },
+     "confidence": 0.75
+    }
+   ],
+   "ms": 1490
+  },
+  {
+   "t": "facts",
+   "facts": [
+    {
+     "topic": "range",
+     "label": "Where it lives",
+     "value": {
+      "shape": "places",
+      "tiles": [
+       "/demo/img/fox-range-0.png",
+       "/demo/img/fox-range-1.png"
+      ],
+      "count": 2086390
+     },
+     "detail": "Each mark is a place where someone has recorded one. Gaps can mean nobody was looking.",
+     "source": {
+      "name": "GBIF",
+      "url": "https://www.gbif.org/species/5219243"
+     },
+     "confidence": 0.95,
+     "retrieved": "2026-12-29"
+    },
+    {
+     "topic": "status",
+     "label": "Conservation",
+     "value": {
+      "shape": "level",
+      "steps": [
+       "Least concern",
+       "Near threatened",
+       "Vulnerable",
+       "Endangered",
+       "Critically endangered",
+       "Extinct in the wild",
+       "Extinct"
+      ],
+      "at": 0,
+      "tone": "status"
+     },
+     "source": {
+      "name": "IUCN Red List via GBIF",
+      "url": "https://apiv3.iucnredlist.org/api/v3/taxonredirect/23062"
+     },
+     "confidence": 0.98,
+     "retrieved": "2026-12-29"
+    }
+   ],
+   "ms": 1510
+  },
+  {
+   "t": "facts",
+   "facts": [
+    {
+     "topic": "remake",
+     "label": "Make your own",
+     "value": {
+      "shape": "sequence",
+      "items": [
+       "Draw a wide triangle for the head.",
+       "Add two tall triangles for the ears.",
+       "Give it a long tail, white at the end."
+      ]
+     },
+     "confidence": 0.85
+    }
+   ],
+   "ms": 1550
+  },
+  {
+   "t": "facts",
+   "facts": [
+    {
+     "topic": "how",
+     "label": "How it works",
+     "value": {
+      "shape": "text",
+      "text": "It hears mice under the snow, then pounces with its front paws."
+     },
+     "confidence": 0.85
+    }
+   ],
+   "ms": 1610
+  },
+  {
+   "t": "facts",
+   "facts": [
+    {
+     "topic": "specs",
+     "label": "Key figures",
+     "value": {
+      "shape": "text",
+      "text": "42 teeth"
+     },
+     "confidence": 0.85
+    }
+   ],
+   "ms": 1670
+  },
+  {
+   "t": "source",
+   "id": "gbif",
+   "name": "GBIF",
+   "gives": "Where it lives, conservation",
+   "state": "ok",
+   "ms": 1680
+  },
+  {
+   "t": "facts",
+   "facts": [
+    {
+     "topic": "limits",
+     "label": "Limits",
+     "value": {
+      "shape": "text",
+      "text": "Cannot outrun a hare for long"
+     },
+     "confidence": 0.7
+    }
+   ],
+   "ms": 1730
+  },
+  {
+   "t": "facts",
+   "facts": [
+    {
+     "topic": "rules",
+     "label": "Rules",
+     "value": {
+      "shape": "text",
+      "text": "Hunting rules differ by country"
+     },
+     "confidence": 0.85
+    }
+   ],
+   "ms": 1790
+  },
+  {
+   "t": "facts",
+   "facts": [
+    {
+     "topic": "size",
+     "label": "Height",
+     "value": {
+      "shape": "size",
+      "metres": 0.425,
+      "axis": "height"
+     },
+     "source": {
+      "name": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q8332"
+     },
+     "confidence": 0.9,
+     "retrieved": "2026-12-29"
+    },
+    {
+     "topic": "lifespan",
+     "label": "Lifespan",
+     "value": {
+      "shape": "quantity",
+      "amount": 5,
+      "unit": "years"
+     },
+     "detail": "The longest recorded life is 21 years.",
+     "source": {
+      "name": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q8332"
+     },
+     "confidence": 0.9,
+     "retrieved": "2026-12-29"
+    },
+    {
+     "topic": "gestation",
+     "label": "Gestation",
+     "value": {
+      "shape": "quantity",
+      "amount": 52,
+      "unit": "days"
+     },
+     "source": {
+      "name": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q8332"
+     },
+     "confidence": 0.9,
+     "retrieved": "2026-12-29"
+    }
+   ],
+   "ms": 1850
+  },
+  {
+   "t": "facts",
+   "facts": [
+    {
+     "topic": "authenticity",
+     "label": "Is it genuine?",
+     "value": {
+      "shape": "text",
+      "text": "Look for the white tail tip, which a gray fox lacks."
+     },
+     "confidence": 0.9
+    }
+   ],
+   "ms": 1850
+  },
+  {
+   "t": "facts",
+   "facts": [
+    {
+     "topic": "collecting",
+     "label": "Rarity",
+     "value": {
+      "shape": "text",
+      "text": "Common. Silver and cross forms are rarer."
+     },
+     "confidence": 0.88
+    }
+   ],
+   "ms": 1910
+  },
+  {
+   "t": "facts",
+   "facts": [
+    {
+     "topic": "demand",
+     "label": "Demand",
+     "value": {
+      "shape": "text",
+      "text": "Once bred widely for its fur"
+     },
+     "confidence": 0.85
+    }
+   ],
+   "ms": 1970
+  },
+  {
+   "t": "source",
+   "id": "wikidata",
+   "name": "Wikidata",
+   "gives": "Maker, dates, materials, size",
+   "state": "ok",
+   "ms": 2020
+  },
+  {
+   "t": "facts",
+   "facts": [
+    {
+     "topic": "simple",
+     "label": "In plain words",
+     "value": {
+      "shape": "text",
+      "text": "A wild cousin of the dog that mostly hunts alone at night."
+     },
+     "confidence": 0.95
+    }
+   ],
+   "ms": 2030
+  },
+  {
+   "t": "facts",
+   "facts": [
+    {
+     "topic": "analogy",
+     "label": "Think of it as",
+     "value": {
+      "shape": "text",
+      "text": "A dog that hunts like a cat"
+     },
+     "confidence": 0.88
+    }
+   ],
+   "ms": 2090
+  },
+  {
+   "t": "facts",
+   "facts": [
+    {
+     "topic": "myth",
+     "label": "Common mistake",
+     "value": {
+      "shape": "text",
+      "text": "A fox in daylight is not always sick. Many hunt by day."
+     },
+     "confidence": 0.9
+    }
+   ],
+   "ms": 2150
+  },
+  {
+   "t": "views",
+   "views": [
+    {
+     "src": "/demo/img/fox-view-0.jpg",
+     "credit": "ClaudiaTen, CC BY-SA 4.0",
+     "href": "https://commons.wikimedia.org/wiki/File:Portrait_of_a_red_fox_in_Rautas_fj%C3%A4llurskog_(4%C3%973).jpg",
+     "caption": "Portrait of a red fox in Rautas fjällurskog (4×3)",
+     "exact": true
+    },
+    {
+     "src": "/demo/img/fox-view-1.jpg",
+     "credit": "U.S. Fish and Wildlife Service Headquarters, CC BY 2.0",
+     "href": "https://commons.wikimedia.org/wiki/File:Red_fox_kits_(40215161564).jpg",
+     "caption": "Young red foxes are called kits, pups, or cubs",
+     "exact": true
+    },
+    {
+     "src": "/demo/img/fox-view-2.jpg",
+     "credit": "Rhododendrites, CC BY-SA 4.0",
+     "href": "https://commons.wikimedia.org/wiki/File:Red_fox_kits_playing_Bombay_Hook_(36455).jpg",
+     "caption": "Two red fox kits playing in Delaware, U.S.",
+     "exact": true
+    },
+    {
+     "src": "/demo/img/fox-view-3.jpg",
+     "credit": "Alan D. Wilson, CC BY-SA 3.0",
+     "href": "https://commons.wikimedia.org/wiki/File:Red_fox.jpg",
+     "caption": "Red fox",
+     "exact": true
+    },
+    {
+     "src": "/demo/img/fox-view-4.jpg",
+     "credit": "Manojkiri photography, CC BY-SA 4.0",
+     "href": "https://commons.wikimedia.org/wiki/File:Arabian_Red_Fox_5_(cropped).jpg",
+     "caption": "Arabian Red Fox 5 (cropped)",
+     "exact": true
+    }
+   ],
+   "ms": 2190
+  },
+  {
+   "t": "facts",
+   "facts": [
+    {
+     "topic": "question",
+     "label": "Ask them",
+     "value": {
+      "shape": "text",
+      "text": "Why is its tail so big?"
+     },
+     "confidence": 0.9,
+     "detail": "It helps with balance, keeps the fox warm like a blanket, and sends signals to others."
+    }
+   ],
+   "ms": 2210
+  },
+  {
+   "t": "facts",
+   "facts": [
+    {
+     "topic": "peers",
+     "label": "Close to it",
+     "confidence": 0.6,
+     "value": {
+      "shape": "peers",
+      "peers": [
+       {
+        "name": "Arctic fox",
+        "note": "White in winter",
+        "wikipediaTitle": "Arctic fox",
+        "image": "/demo/img/fox-near-0.jpg",
+        "credit": "Wikipedia: Arctic fox",
+        "creditUrl": "https://en.wikipedia.org/wiki/Arctic_fox"
+       },
+       {
+        "name": "Gray fox",
+        "note": "Climbs trees",
+        "wikipediaTitle": "Gray fox",
+        "image": "/demo/img/fox-near-1.jpg",
+        "credit": "Wikipedia: Gray fox",
+        "creditUrl": "https://en.wikipedia.org/wiki/Gray_fox"
+       },
+       {
+        "name": "Fennec fox",
+        "note": "Huge ears",
+        "wikipediaTitle": "Fennec fox",
+        "image": "/demo/img/fox-near-2.jpg",
+        "credit": "Wikipedia: Fennec fox",
+        "creditUrl": "https://en.wikipedia.org/wiki/Fennec_fox"
+       },
+       {
+        "name": "Coyote",
+        "note": "Larger, longer legs",
+        "wikipediaTitle": "Coyote",
+        "image": "/demo/img/fox-near-3.jpg",
+        "credit": "Wikipedia: Coyote",
+        "creditUrl": "https://en.wikipedia.org/wiki/Coyote"
+       }
+      ]
+     }
+    }
+   ],
+   "ms": 2270
+  },
+  {
+   "t": "facts",
+   "facts": [
+    {
+     "topic": "weight",
+     "label": "Weight",
+     "value": {
+      "shape": "range",
+      "low": 3,
+      "high": 14,
+      "unit": "kg"
+     },
+     "confidence": 0.8,
+     "detail": "Northern foxes are the largest."
+    }
+   ],
+   "ms": 2330
+  },
+  {
+   "t": "source",
+   "id": "commons",
+   "name": "Wikimedia Commons",
+   "gives": "More pictures of it",
+   "state": "ok",
+   "ms": 2360
+  },
+  {
+   "t": "facts",
+   "facts": [
+    {
+     "topic": "speed",
+     "label": "Top speed",
+     "value": {
+      "shape": "quantity",
+      "amount": 50,
+      "unit": "km/h"
+     },
+     "confidence": 0.7
+    }
+   ],
+   "ms": 2390
+  },
+  {
+   "t": "facts",
+   "facts": [
+    {
+     "topic": "lineage",
+     "label": "Family",
+     "value": {
+      "shape": "sequence",
+      "items": [
+       "Mammals",
+       "Carnivorans",
+       "Canids",
+       "Typical Foxes",
+       "Red Fox"
+      ]
+     },
+     "detail": "Scientific name: Vulpes vulpes.",
+     "source": {
+      "name": "iNaturalist",
+      "url": "https://www.inaturalist.org/taxa/42069"
+     },
+     "confidence": 0.96,
+     "retrieved": "2026-12-29"
+    },
+    {
+     "topic": "photos",
+     "label": "In the wild",
+     "value": {
+      "shape": "media",
+      "images": [
+       {
+        "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/6568074/medium.jpg",
+        "credit": "(c) Joanne Muis Redwood, some rights reserved (CC BY-NC), uploaded by Joanne Muis Redwood",
+        "href": "https://www.inaturalist.org/photos/6568074"
+       },
+       {
+        "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/212643682/medium.jpeg",
+        "credit": "(c) James Logan, some rights reserved (CC BY-NC), uploaded by James Logan",
+        "href": "https://www.inaturalist.org/photos/212643682"
+       },
+       {
+        "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/15458580/medium.jpg",
+        "credit": "(c) morganfbs, some rights reserved (CC BY-NC), uploaded by morganfbs",
+        "href": "https://www.inaturalist.org/photos/15458580"
+       }
+      ]
+     },
+     "source": {
+      "name": "iNaturalist",
+      "url": "https://www.inaturalist.org/taxa/42069"
+     },
+     "confidence": 0.95,
+     "retrieved": "2026-12-29"
+    },
+    {
+     "topic": "sounds",
+     "label": "Hear it",
+     "value": {
+      "shape": "recordings",
+      "sounds": [
+       {
+        "name": "US, 2026",
+        "src": "https://static.inaturalist.org/sounds/1753373.m4a?1769733746",
+        "preview": "https://static.inaturalist.org/sounds/1753373.m4a?1769733746",
+        "credit": "(c) Misha Zitser, some rights reserved (CC BY-NC)",
+        "href": "https://www.inaturalist.org/observations/336635106"
+       },
+       {
+        "name": "GB, 2026",
+        "src": "https://static.inaturalist.org/sounds/1765352.m4a?1770940813",
+        "preview": "https://static.inaturalist.org/sounds/1765352.m4a?1770940813",
+        "credit": "(c) Misha Zitser, some rights reserved (CC BY-NC)",
+        "href": "https://www.inaturalist.org/observations/338375241"
+       },
+       {
+        "name": "France, 2026",
+        "src": "https://static.inaturalist.org/sounds/1805191.wav?1773481784",
+        "preview": "https://static.inaturalist.org/sounds/1805191.wav?1773481784",
+        "credit": "(c) Yves Bas, some rights reserved (CC BY)",
+        "href": "https://www.inaturalist.org/observations/342879989"
+       }
+      ]
+     },
+     "detail": "Recorded by people who heard one. Keep looking to play it.",
+     "source": {
+      "name": "iNaturalist",
+      "url": "https://www.inaturalist.org/taxa/42069"
+     },
+     "confidence": 0.92,
+     "retrieved": "2026-12-29"
+    }
+   ],
+   "ms": 2530
+  },
+  {
+   "t": "source",
+   "id": "inaturalist",
+   "name": "iNaturalist",
+   "gives": "Family tree, photos",
+   "state": "ok",
+   "ms": 2700
+  },
+  {
+   "t": "facts",
+   "facts": [
+    {
+     "topic": "film",
+     "label": "On film",
+     "source": {
+      "name": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Berlin_Fuchs_Turmstrasse_asv2024-04_video.webm"
+     },
+     "confidence": 0.93,
+     "value": {
+      "shape": "video",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/d1/Berlin_Fuchs_Turmstrasse_asv2024-04_video.webm/Berlin_Fuchs_Turmstrasse_asv2024-04_video.webm.240p.vp9.webm",
+      "poster": "/demo/img/fox-film.jpg",
+      "seconds": 43,
+      "credit": "A.Savin, FAL",
+      "href": "https://commons.wikimedia.org/wiki/File:Berlin_Fuchs_Turmstrasse_asv2024-04_video.webm"
+     },
+     "retrieved": "2026-12-30"
+    }
+   ],
+   "ms": 2870
+  },
+  {
+   "t": "source",
+   "id": "commons-film",
+   "name": "Wikimedia Commons",
+   "gives": "Film",
+   "state": "ok",
+   "ms": 3040
+  },
+  {
+   "t": "facts",
+   "facts": [
+    {
+     "topic": "sounds",
+     "label": "Hear it",
+     "value": {
+      "shape": "recordings",
+      "sounds": [
+       {
+        "name": "Recording",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/79/Red_Fox_%28Vulpes_vulpes%29_%28W1CDR0001529_BD12%29.ogg/Red_Fox_%28Vulpes_vulpes%29_%28W1CDR0001529_BD12%29.ogg.mp3",
+        "preview": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/79/Red_Fox_%28Vulpes_vulpes%29_%28W1CDR0001529_BD12%29.ogg/Red_Fox_%28Vulpes_vulpes%29_%28W1CDR0001529_BD12%29.ogg.mp3",
+        "credit": "CC BY-SA 4.0",
+        "href": "https://commons.wikimedia.org/wiki/File:Red_Fox_(Vulpes_vulpes)_(W1CDR0001529_BD12).ogg"
+       }
+      ]
+     },
+     "source": {
+      "name": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Red_Fox_(Vulpes_vulpes)_(W1CDR0001529_BD12).ogg"
+     },
+     "confidence": 0.93,
+     "retrieved": "2026-12-30"
+    }
+   ],
+   "ms": 3040
+  },
+  {
+   "t": "source",
+   "id": "commons-sound",
+   "name": "Wikimedia Commons",
+   "gives": "Sound",
+   "state": "ok",
+   "ms": 3210
+  },
+  {
+   "t": "done",
+   "ms": 3260
+  }
+ ]
+}

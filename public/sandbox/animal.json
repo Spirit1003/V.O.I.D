@@ -1,0 +1,551 @@
+{
+ "id": "animal",
+ "label": "Wolf",
+ "origin": "recorded",
+ "made": "2026-12-30",
+ "identity": {
+  "name": "Wolf",
+  "category": "animal",
+  "kind": "wild canid",
+  "confidence": 0.95,
+  "couldAlsoBe": [
+   "Dog"
+  ],
+  "wikipediaTitle": "Wolf",
+  "searchQuery": "Wolf",
+  "scientificName": "Canis lupus"
+ },
+ "facts": [
+  {
+   "topic": "danger",
+   "label": "Danger to people",
+   "value": {
+    "shape": "level",
+    "steps": [
+     "Harmless",
+     "Low",
+     "Moderate",
+     "High",
+     "Deadly"
+    ],
+    "at": 2,
+    "tone": "status"
+   },
+   "confidence": 0.85,
+   "detail": "Attacks on people are rare. Keep your distance, do not run, and never feed one."
+  },
+  {
+   "topic": "diet",
+   "label": "Eats",
+   "value": {
+    "shape": "list",
+    "items": [
+     {
+      "name": "Deer"
+     },
+     {
+      "name": "Elk"
+     },
+     {
+      "name": "Wild boar"
+     },
+     {
+      "name": "Hares"
+     },
+     {
+      "name": "Carrion"
+     }
+    ]
+   },
+   "confidence": 0.92
+  },
+  {
+   "topic": "behaviour",
+   "label": "Behaviour",
+   "value": {
+    "shape": "text",
+    "text": "Lives in family groups and tires out large prey together."
+   },
+   "confidence": 0.92
+  },
+  {
+   "topic": "history",
+   "label": "Its story",
+   "value": {
+    "shape": "text",
+    "text": "The first animal people tamed. All dogs descend from wolves."
+   },
+   "confidence": 0.92
+  },
+  {
+   "topic": "surprise",
+   "label": "Surprising",
+   "value": {
+    "shape": "text",
+    "text": "A howl can be heard several kilometres away."
+   },
+   "confidence": 0.88
+  },
+  {
+   "topic": "culture",
+   "label": "What it means to people",
+   "value": {
+    "shape": "text",
+    "text": "In legend, a she-wolf raised the twins who founded Rome."
+   },
+   "confidence": 0.93
+  },
+  {
+   "topic": "encounter",
+   "label": "Good to know",
+   "value": {
+    "shape": "text",
+    "text": "Stand tall, face it and back away slowly."
+   },
+   "confidence": 0.88
+  },
+  {
+   "topic": "form",
+   "label": "Shape and texture",
+   "value": {
+    "shape": "text",
+    "text": "Long legs, narrow chest, hanging tail"
+   },
+   "confidence": 0.88
+  },
+  {
+   "topic": "style",
+   "label": "Style",
+   "value": {
+    "shape": "text",
+    "text": "Heavy ruff, pale muzzle"
+   },
+   "confidence": 0.7
+  },
+  {
+   "topic": "remake",
+   "label": "Make your own",
+   "value": {
+    "shape": "sequence",
+    "items": [
+     "Draw a wedge for the head.",
+     "Add a wider shape for the ruff.",
+     "Keep the legs long and close together."
+    ]
+   },
+   "confidence": 0.8
+  },
+  {
+   "topic": "specs",
+   "label": "Key figures",
+   "value": {
+    "shape": "text",
+    "text": "42 teeth"
+   },
+   "confidence": 0.88
+  },
+  {
+   "topic": "weight",
+   "label": "Weight",
+   "value": {
+    "shape": "range",
+    "low": 25,
+    "high": 50,
+    "unit": "kg"
+   },
+   "confidence": 0.8
+  },
+  {
+   "topic": "speed",
+   "label": "Top speed",
+   "value": {
+    "shape": "quantity",
+    "amount": 60,
+    "unit": "km/h"
+   },
+   "confidence": 0.7
+  },
+  {
+   "topic": "lifespan",
+   "label": "Lifespan",
+   "value": {
+    "shape": "range",
+    "low": 6,
+    "high": 8,
+    "unit": "years"
+   },
+   "confidence": 0.75
+  },
+  {
+   "topic": "size",
+   "label": "Size",
+   "value": {
+    "shape": "size",
+    "metres": 0.75,
+    "axis": "height"
+   },
+   "confidence": 0.75
+  },
+  {
+   "topic": "rules",
+   "label": "Rules",
+   "value": {
+    "shape": "text",
+    "text": "Protected in many countries"
+   },
+   "confidence": 0.85
+  },
+  {
+   "topic": "authenticity",
+   "label": "Is it genuine?",
+   "value": {
+    "shape": "text",
+    "text": "Yellow eyes, longer legs than a dog, and a straight tail."
+   },
+   "confidence": 0.8
+  },
+  {
+   "topic": "simple",
+   "label": "In plain words",
+   "value": {
+    "shape": "text",
+    "text": "The wild ancestor of every dog, living and hunting with its family."
+   },
+   "confidence": 0.95
+  },
+  {
+   "topic": "analogy",
+   "label": "Think of it as",
+   "value": {
+    "shape": "text",
+    "text": "More like a family than a gang"
+   },
+   "confidence": 0.88
+  },
+  {
+   "topic": "myth",
+   "label": "Common mistake",
+   "value": {
+    "shape": "text",
+    "text": "A pack is not led by a fighter, but by two parents."
+   },
+   "confidence": 0.92
+  },
+  {
+   "topic": "question",
+   "label": "Ask them",
+   "value": {
+    "shape": "text",
+    "text": "Why do wolves howl?"
+   },
+   "confidence": 0.88,
+   "detail": "To find each other, and to tell other packs to stay away. Not at the moon."
+  },
+  {
+   "topic": "peers",
+   "label": "Close to it",
+   "confidence": 0.6,
+   "value": {
+    "shape": "peers",
+    "peers": [
+     {
+      "name": "Coyote",
+      "note": "Smaller, sharper face",
+      "wikipediaTitle": "Coyote",
+      "image": "/sandbox/img/animal-near-0.jpg",
+      "credit": "Wikipedia: Coyote",
+      "creditUrl": "https://en.wikipedia.org/wiki/Coyote"
+     },
+     {
+      "name": "Golden jackal",
+      "note": "Fox-sized",
+      "wikipediaTitle": "Golden jackal",
+      "image": "/sandbox/img/animal-near-1.jpg",
+      "credit": "Wikipedia: Golden jackal",
+      "creditUrl": "https://en.wikipedia.org/wiki/Golden_jackal"
+     },
+     {
+      "name": "African wild dog",
+      "note": "Patchy coat",
+      "wikipediaTitle": "African wild dog",
+      "image": "/sandbox/img/animal-near-2.jpg",
+      "credit": "Wikipedia: African wild dog",
+      "creditUrl": "https://en.wikipedia.org/wiki/African_wild_dog"
+     },
+     {
+      "name": "Maned wolf",
+      "note": "Not a wolf at all",
+      "wikipediaTitle": "Maned wolf",
+      "image": "/sandbox/img/animal-near-3.jpg",
+      "credit": "Wikipedia: Maned wolf",
+      "creditUrl": "https://en.wikipedia.org/wiki/Maned_wolf"
+     }
+    ]
+   }
+  },
+  {
+   "topic": "summary",
+   "label": "What it is",
+   "value": {
+    "shape": "text",
+    "text": "The wolf (Canis lupus; pl.: wolves), also known as the grey wolf or gray wolf, is a canine native to Eurasia and North America."
+   },
+   "detail": "More than 30 subspecies of Canis lupus have been recognized, including the dog and the dingo, though grey wolves, as popularly understood, include only naturally occurring wild subspecies. The wolf is the largest wild extant member of the family Canidae.",
+   "source": {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Wolf"
+   },
+   "confidence": 0.95,
+   "retrieved": "2026-12-30"
+  },
+  {
+   "topic": "range",
+   "label": "Where it lives",
+   "value": {
+    "shape": "places",
+    "tiles": [
+     "/sandbox/img/animal-range-0.png",
+     "/sandbox/img/animal-range-1.png"
+    ],
+    "count": 277675
+   },
+   "detail": "Each mark is a place where someone has recorded one. Gaps can mean nobody was looking.",
+   "source": {
+    "name": "GBIF",
+    "url": "https://www.gbif.org/species/5219173"
+   },
+   "confidence": 0.95,
+   "retrieved": "2026-12-30"
+  },
+  {
+   "topic": "status",
+   "label": "Conservation",
+   "value": {
+    "shape": "level",
+    "steps": [
+     "Least concern",
+     "Near threatened",
+     "Vulnerable",
+     "Endangered",
+     "Critically endangered",
+     "Extinct in the wild",
+     "Extinct"
+    ],
+    "at": 0,
+    "tone": "status"
+   },
+   "source": {
+    "name": "IUCN Red List via GBIF",
+    "url": "https://apiv3.iucnredlist.org/api/v3/taxonredirect/3746"
+   },
+   "confidence": 0.98,
+   "retrieved": "2026-12-30"
+  },
+  {
+   "topic": "lifespan",
+   "label": "Longest recorded life",
+   "value": {
+    "shape": "quantity",
+    "amount": 21,
+    "unit": "years"
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q18498"
+   },
+   "confidence": 0.9,
+   "retrieved": "2026-12-30"
+  },
+  {
+   "topic": "gestation",
+   "label": "Gestation",
+   "value": {
+    "shape": "quantity",
+    "amount": 62,
+    "unit": "days"
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q18498"
+   },
+   "confidence": 0.9,
+   "retrieved": "2026-12-30"
+  },
+  {
+   "topic": "sounds",
+   "label": "Hear it",
+   "value": {
+    "shape": "recordings",
+    "sounds": [
+     {
+      "name": "Recording",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/8/87/Wolf_howls.ogg/Wolf_howls.ogg.mp3",
+      "preview": "https://upload.wikimedia.org/wikipedia/commons/transcoded/8/87/Wolf_howls.ogg/Wolf_howls.ogg.mp3",
+      "credit": "Public domain",
+      "href": "https://commons.wikimedia.org/wiki/File:Wolf_howls.ogg"
+     }
+    ]
+   },
+   "source": {
+    "name": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Wolf_howls.ogg"
+   },
+   "confidence": 0.93,
+   "retrieved": "2026-12-30"
+  },
+  {
+   "topic": "film",
+   "label": "On film",
+   "source": {
+    "name": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Die_Sinne_des_Wolfs.webm"
+   },
+   "confidence": 0.93,
+   "value": {
+    "shape": "video",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/2/26/Die_Sinne_des_Wolfs.webm/Die_Sinne_des_Wolfs.webm.240p.vp9.webm",
+    "poster": "/sandbox/img/animal-film.jpg",
+    "seconds": 63,
+    "credit": "ZDF/Terra X/Spiegel TV/Kirsten Hoehne, Nanje de Joung-Teusch, CC BY 4.0",
+    "href": "https://commons.wikimedia.org/wiki/File:Die_Sinne_des_Wolfs.webm"
+   },
+   "retrieved": "2026-12-30"
+  },
+  {
+   "topic": "lineage",
+   "label": "Family",
+   "value": {
+    "shape": "sequence",
+    "items": [
+     "Mammals",
+     "Carnivorans",
+     "Canids",
+     "Wolves and Dogs",
+     "Gray Wolf"
+    ]
+   },
+   "detail": "Scientific name: Canis lupus.",
+   "source": {
+    "name": "iNaturalist",
+    "url": "https://www.inaturalist.org/taxa/42048"
+   },
+   "confidence": 0.96,
+   "retrieved": "2026-12-30"
+  },
+  {
+   "topic": "photos",
+   "label": "In the wild",
+   "value": {
+    "shape": "media",
+    "images": [
+     {
+      "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/43410580/medium.jpg",
+      "credit": "(c) Brian Starzomski, some rights reserved (CC BY-NC), uploaded by Brian Starzomski",
+      "href": "https://www.inaturalist.org/photos/43410580"
+     },
+     {
+      "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/179016852/medium.jpg",
+      "credit": "(c) John Eppler, some rights reserved (CC BY-NC), uploaded by John Eppler",
+      "href": "https://www.inaturalist.org/photos/179016852"
+     },
+     {
+      "src": "https://inaturalist-open-data.s3.amazonaws.com/photos/246190631/medium.jpeg",
+      "credit": "(c) Zhuofei Lu, some rights reserved (CC BY-NC-SA), uploaded by Zhuofei Lu",
+      "href": "https://www.inaturalist.org/photos/246190631"
+     }
+    ]
+   },
+   "source": {
+    "name": "iNaturalist",
+    "url": "https://www.inaturalist.org/taxa/42048"
+   },
+   "confidence": 0.95,
+   "retrieved": "2026-12-30"
+  },
+  {
+   "topic": "sounds",
+   "label": "Hear it",
+   "value": {
+    "shape": "recordings",
+    "sounds": [
+     {
+      "name": "US, 2024",
+      "src": "https://static.inaturalist.org/sounds/1229863.m4a?1728961075",
+      "preview": "https://static.inaturalist.org/sounds/1229863.m4a?1728961075",
+      "credit": "(c) Andrew Pauly, some rights reserved (CC BY-NC)",
+      "href": "https://www.inaturalist.org/observations/247417370"
+     },
+     {
+      "name": "DE, 2020",
+      "src": "https://static.inaturalist.org/sounds/156614.mp3?1609617760",
+      "preview": "https://static.inaturalist.org/sounds/156614.mp3?1609617760",
+      "credit": "(c) Christoph Moning, some rights reserved (CC BY)",
+      "href": "https://www.inaturalist.org/observations/67472595"
+     },
+     {
+      "name": "USA, 2022",
+      "src": "https://static.inaturalist.org/sounds/433022.wav?1652196414",
+      "preview": "https://static.inaturalist.org/sounds/433022.wav?1652196414",
+      "credit": "(c) psweet, some rights reserved (CC BY-SA)",
+      "href": "https://www.inaturalist.org/observations/116429030"
+     }
+    ]
+   },
+   "detail": "Recorded by people who heard one. Keep looking to play it.",
+   "source": {
+    "name": "iNaturalist",
+    "url": "https://www.inaturalist.org/taxa/42048"
+   },
+   "confidence": 0.92,
+   "retrieved": "2026-12-30"
+  }
+ ],
+ "views": [
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Eurasian_wolf_2.jpg/960px-Eurasian_wolf_2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "User:Mas3cf, CC BY-SA 4.0",
+   "href": "https://commons.wikimedia.org/wiki/File:Eurasian_wolf_2.jpg",
+   "caption": "Eurasian wolf 2",
+   "exact": true
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Canis_mosbachensis_Wikipedia_Juandertal.jpg/960px-Canis_mosbachensis_Wikipedia_Juandertal.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Juandertal, CC BY-SA 4.0",
+   "href": "https://commons.wikimedia.org/wiki/File:Canis_mosbachensis_Wikipedia_Juandertal.jpg",
+   "caption": "Life restoration of Canis mosbachensis, the wolf's immediate ancestor",
+   "exact": true
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/F1_wolf-dog_hybrids_from_Wildlife_Park_Kadzidlowo%2C_Poland.png/960px-F1_wolf-dog_hybrids_from_Wildlife_Park_Kadzidlowo%2C_Poland.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Maris Hindrikson et al, CC BY 3.0",
+   "href": "https://commons.wikimedia.org/wiki/File:F1_wolf-dog_hybrids_from_Wildlife_Park_Kadzidlowo,_Poland.png",
+   "caption": "Wolf–dog hybrids in the wild animal park at Kadzidłowo, Poland. Left: product of a male…",
+   "exact": true
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Front_view_of_a_resting_Canis_lupus_ssp.jpg/960px-Front_view_of_a_resting_Canis_lupus_ssp.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Gary Kramer, Public domain",
+   "href": "https://commons.wikimedia.org/wiki/File:Front_view_of_a_resting_Canis_lupus_ssp.jpg",
+   "caption": "A North American wolf",
+   "exact": true
+  },
+  {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Lupo_in_Sassoferrato.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "credit": "[2], CC BY 2.0",
+   "href": "https://commons.wikimedia.org/wiki/File:Lupo_in_Sassoferrato.jpg",
+   "caption": "An Italian wolf in a mountainous habitat in the Apennines in Sassoferrato, Italy",
+   "exact": true
+  }
+ ],
+ "figure": {
+  "paths": [
+   "M1925 9140 c-18 -20 -21 -42 -26 -194 -3 -94 -11 -183 -17 -197 -11 -28 -69 -99 -81 -99 -3 0 -19 26 -36 58 -29 56 -187 226 -231 250 -21 11 -21 9 -33 -161 -33 -475 -103 -749 -241 -937 -142 -194 -230 -369 -291 -580 -50 -174 -75 -231 -121 -286 -109 -131 -380 -325 -723 -519 -66 -38 -122 -70 -124 -71 -2 -2 12 -47 30 -101 40 -115 85 -187 154 -244 49 -41 195 -119 222 -119 8 0 40 -29 73 -63 160 -171 334 -192 902 -108 439 66 635 70 792 17 101 -34 143 -63 364 -250 633 -537 1312 -1175 1455 -1368 65 -87 87 -106 371 -318 320 -238 419 -344 420 -450 1 -42 -6 -58 -56 -131 -31 -46 -132 -178 -224 -294 -316 -396 -459 -601 -558 -795 -101 -197 -128 -341 -90 -471 99 -337 617 -854 976 -973 130 -44 216 -31 290 41 45 44 54 79 34 127 -32 77 -144 161 -436 326 -297 167 -373 226 -419 323 -100 212 -51 496 113 661 78 78 155 119 286 150 173 40 297 89 540 210 218 109 440 236 669 383 46 30 85 52 87 50 7 -6 31 -229 48 -432 46 -551 41 -1021 -14 -1277 -51 -237 -224 -571 -372 -720 -80 -80 -132 -103 -341 -149 -100 -23 -208 -52 -240 -64 -71 -29 -145 -83 -183 -132 -27 -36 -73 -136 -74 -160 0 -10 92 -13 428 -13 l427 0 162 198 c89 108 215 257 280 330 202 227 198 218 238 582 38 356 65 467 160 670 111 236 131 358 165 1028 6 112 15 240 21 285 18 154 64 268 120 298 11 5 118 28 237 50 515 95 1190 253 1637 384 135 39 298 94 457 154 37 13 81 21 121 21 133 0 219 -73 449 -380 314 -420 347 -446 1068 -820 643 -334 872 -479 964 -612 33 -48 38 -65 46 -144 5 -49 10 -128 10 -177 l0 -87 -48 -68 c-261 -362 -341 -692 -205 -843 43 -47 76 -66 132 -75 48 -8 48 -10 -1 -112 -32 -68 -57 -90 -273 -237 -124 -85 -233 -193 -269 -267 -35 -72 -55 -180 -37 -202 17 -20 97 -36 182 -36 110 0 490 46 503 61 2 2 20 56 41 119 133 406 294 802 392 963 20 34 67 94 103 132 81 85 131 173 181 316 53 149 80 291 82 419 1 136 -13 184 -68 235 l-43 40 25 115 c28 135 36 338 15 408 -19 64 -62 106 -134 132 -152 55 -465 237 -832 483 l-89 59 5 67 c9 120 57 213 232 449 264 357 363 546 421 812 24 107 30 426 12 545 -8 50 -14 91 -13 92 1 1 28 -35 61 -80 276 -384 637 -809 970 -1142 368 -368 692 -619 1000 -772 123 -62 214 -95 364 -133 215 -54 293 -65 486 -65 167 0 184 2 230 23 120 55 151 133 102 252 -67 162 -283 373 -629 616 -288 202 -515 418 -1086 1034 -869 937 -1257 1276 -1707 1495 -266 130 -450 176 -700 177 -194 0 -252 11 -547 101 -376 116 -567 160 -867 197 -245 31 -413 40 -731 40 -498 0 -876 -31 -1550 -125 -521 -73 -609 -79 -1090 -80 -448 0 -554 6 -870 51 -695 99 -1341 321 -1955 672 -318 182 -446 273 -572 405 -91 96 -155 191 -253 378 -104 198 -153 269 -242 355 -114 111 -256 195 -448 267 -137 51 -142 52 -165 27z"
+  ],
+  "transform": "translate(0.000000,916.000000) scale(0.100000,-0.100000)",
+  "credit": "David Orr, via PhyloPic",
+  "href": "https://www.phylopic.org/images/da5faa63-085f-4523-a542-e71cb386c999"
+ },
+ "photo": "/sandbox/img/animal.jpg",
+ "credit": "Photo: User:Mas3cf, CC BY-SA 4.0",
+ "creditUrl": "https://commons.wikimedia.org/wiki/File:Eurasian_wolf_2.jpg"
+}

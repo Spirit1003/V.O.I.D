@@ -1,0 +1,360 @@
+{
+ "id": "perfume",
+ "label": "Chanel No. 5",
+ "origin": "recorded",
+ "made": "2026-12-30",
+ "identity": {
+  "name": "Chanel No. 5",
+  "category": "product",
+  "kind": "eau de parfum",
+  "confidence": 0.95,
+  "couldAlsoBe": [],
+  "wikipediaTitle": "Chanel No. 5",
+  "searchQuery": "Chanel No. 5",
+  "brand": "Chanel",
+  "aisle": "beauty"
+ },
+ "facts": [
+  {
+   "topic": "hazard",
+   "label": "Hazards",
+   "value": {
+    "shape": "level",
+    "steps": [
+     "Harmless",
+     "Low",
+     "Moderate",
+     "High",
+     "Deadly"
+    ],
+    "at": 2,
+    "tone": "status"
+   },
+   "confidence": 0.88,
+   "detail": "Burns easily. Keep it away from flames and eyes. Fragrances can irritate sensitive skin."
+  },
+  {
+   "topic": "materials",
+   "label": "Made of",
+   "value": {
+    "shape": "list",
+    "items": [
+     {
+      "name": "Aldehydes"
+     },
+     {
+      "name": "Ylang-ylang"
+     },
+     {
+      "name": "Jasmine"
+     },
+     {
+      "name": "Rose"
+     },
+     {
+      "name": "Sandalwood"
+     },
+     {
+      "name": "Vanilla"
+     }
+    ]
+   },
+   "confidence": 0.82,
+   "detail": "What people smell in it, from the first minute to the last hours."
+  },
+  {
+   "topic": "history",
+   "label": "Its story",
+   "value": {
+    "shape": "text",
+    "text": "In 1921, Coco Chanel chose the fifth of several numbered samples."
+   },
+   "confidence": 0.93
+  },
+  {
+   "topic": "surprise",
+   "label": "Surprising",
+   "value": {
+    "shape": "text",
+    "text": "Andy Warhol turned the bottle into prints in 1985."
+   },
+   "confidence": 0.88
+  },
+  {
+   "topic": "culture",
+   "label": "What it means to people",
+   "value": {
+    "shape": "text",
+    "text": "Marilyn Monroe said it was all she wore in bed."
+   },
+   "confidence": 0.88
+  },
+  {
+   "topic": "how",
+   "label": "How it works",
+   "value": {
+    "shape": "text",
+    "text": "First a sparkle, then flowers, then woods and vanilla."
+   },
+   "confidence": 0.88
+  },
+  {
+   "topic": "form",
+   "label": "Shape and texture",
+   "value": {
+    "shape": "text",
+    "text": "Plain rectangle, white label, gem-cut stopper"
+   },
+   "confidence": 0.92
+  },
+  {
+   "topic": "style",
+   "label": "Style",
+   "value": {
+    "shape": "text",
+    "text": "Modernist laboratory bottle"
+   },
+   "confidence": 0.85
+  },
+  {
+   "topic": "influences",
+   "label": "Influences",
+   "value": {
+    "shape": "text",
+    "text": "Opened the way for perfumes that smell of an idea."
+   },
+   "confidence": 0.82
+  },
+  {
+   "topic": "care",
+   "label": "Care",
+   "value": {
+    "shape": "text",
+    "text": "Keep it cool and dark. Light and heat spoil it first."
+   },
+   "confidence": 0.92
+  },
+  {
+   "topic": "price",
+   "label": "Price",
+   "value": {
+    "shape": "range",
+    "low": 100,
+    "high": 180,
+    "unit": "USD"
+   },
+   "confidence": 0.5,
+   "detail": "For 50 to 100 ml of eau de parfum in a shop."
+  },
+  {
+   "topic": "authenticity",
+   "label": "Is it genuine?",
+   "value": {
+    "shape": "text",
+    "text": "The batch codes on the bottle and the box should match."
+   },
+   "confidence": 0.82
+  },
+  {
+   "topic": "collecting",
+   "label": "Rarity",
+   "value": {
+    "shape": "text",
+    "text": "Common, except sealed bottles from before 1960"
+   },
+   "confidence": 0.65
+  },
+  {
+   "topic": "simple",
+   "label": "In plain words",
+   "value": {
+    "shape": "text",
+    "text": "A smell of flowers and something like clean soap."
+   },
+   "confidence": 0.88
+  },
+  {
+   "topic": "analogy",
+   "label": "Think of it as",
+   "value": {
+    "shape": "text",
+    "text": "An orchestra instead of a solo."
+   },
+   "confidence": 0.8
+  },
+  {
+   "topic": "myth",
+   "label": "Common mistake",
+   "value": {
+    "shape": "text",
+    "text": "Not the first perfume with aldehydes, but it made them famous."
+   },
+   "confidence": 0.85
+  },
+  {
+   "topic": "peers",
+   "label": "Close to it",
+   "confidence": 0.6,
+   "value": {
+    "shape": "peers",
+    "peers": [
+     {
+      "name": "Shalimar",
+      "note": "Warm, with vanilla",
+      "wikipediaTitle": "Shalimar (perfume)",
+      "image": "/sandbox/img/perfume-near-0.jpg",
+      "credit": "Wikipedia: Shalimar (perfume)",
+      "creditUrl": "https://en.wikipedia.org/wiki/Shalimar_(perfume)"
+     },
+     {
+      "name": "Arpège",
+      "note": "Another floral with aldehydes",
+      "wikipediaTitle": "Arpège",
+      "image": "/sandbox/img/perfume-near-1.jpg",
+      "credit": "Wikipedia: Arpège",
+      "creditUrl": "https://en.wikipedia.org/wiki/Arp%C3%A8ge"
+     },
+     {
+      "name": "Joy",
+      "note": "Rose and jasmine",
+      "wikipediaTitle": "Joy (perfume)",
+      "image": "/sandbox/img/perfume-near-2.jpg",
+      "credit": "Wikipedia: Joy (perfume)",
+      "creditUrl": "https://en.wikipedia.org/wiki/Joy_(perfume)"
+     }
+    ]
+   }
+  },
+  {
+   "topic": "price",
+   "label": "Asking price in 2022",
+   "value": {
+    "shape": "range",
+    "low": 116.8,
+    "high": 174.62,
+    "unit": "USD"
+   },
+   "detail": "From 10 listings at Perfume Worldwide, Wal-Mart.com, Rakuten(Buy.com). Last seen January 2022, so expect it to have changed.",
+   "source": {
+    "name": "UPCitemdb",
+    "url": "https://www.upcitemdb.com/query?s=Chanel+No.+5&type=2"
+   },
+   "confidence": 0.55,
+   "asOf": "2022-01-09",
+   "retrieved": "2026-12-30"
+  },
+  {
+   "topic": "summary",
+   "label": "What it is",
+   "value": {
+    "shape": "text",
+    "text": "Chanel No. 5 is the first perfume launched by French couturier Gabrielle \"Coco\" Chanel in 1921."
+   },
+   "detail": "The scent formula for the fragrance was compounded by French-Russian chemist and perfumer Ernest Beaux. The design of its bottle has been an important part of the product's branding.",
+   "source": {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Chanel_No._5"
+   },
+   "confidence": 0.95,
+   "retrieved": "2026-12-30"
+  },
+  {
+   "topic": "timeline",
+   "label": "Through time",
+   "value": {
+    "shape": "timeline",
+    "moments": [
+     {
+      "year": 1937,
+      "text": "Coco Chanel was the first face of the fragrance, appearing in the advertisement published by Harper's Bazaar in 1937.",
+      "source": {
+       "name": "Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Chanel_No._5"
+      }
+     }
+    ]
+   },
+   "source": {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Chanel_No._5"
+   },
+   "confidence": 0.9,
+   "retrieved": "2026-12-30"
+  },
+  {
+   "topic": "since",
+   "label": "Around since",
+   "value": {
+    "shape": "quantity",
+    "amount": 1921,
+    "unit": "year"
+   },
+   "detail": "That is 105 years ago.",
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q820507"
+   },
+   "confidence": 0.9,
+   "retrieved": "2026-12-30"
+  },
+  {
+   "topic": "timeline",
+   "label": "Through time",
+   "value": {
+    "shape": "timeline",
+    "moments": [
+     {
+      "year": 1921,
+      "text": "Created",
+      "source": {
+       "name": "Wikidata",
+       "url": "https://www.wikidata.org/wiki/Q820507"
+      }
+     }
+    ]
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q820507"
+   },
+   "confidence": 0.9,
+   "retrieved": "2026-12-30"
+  },
+  {
+   "topic": "related",
+   "label": "Connected to",
+   "value": {
+    "shape": "relations",
+    "items": [
+     {
+      "name": "Coco Chanel",
+      "how": "named after"
+     },
+     {
+      "name": "Chanel",
+      "how": "owned by"
+     }
+    ]
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q820507"
+   },
+   "confidence": 0.9,
+   "retrieved": "2026-12-30"
+  }
+ ],
+ "views": [
+  {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Ernest_Beaux.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "credit": "Unknown authorUnknown author, Public domain",
+   "href": "https://commons.wikimedia.org/wiki/File:Ernest_Beaux.jpg",
+   "caption": "Le nez de Chanel: The perfumer Ernest Beaux (1881–1961)",
+   "exact": true
+  }
+ ],
+ "figure": null,
+ "photo": "/sandbox/img/perfume.jpg",
+ "credit": "Photo: arz, Public domain",
+ "creditUrl": "https://commons.wikimedia.org/wiki/File:CHANEL_No5_parfum.jpg"
+}

@@ -1,0 +1,506 @@
+{
+ "id": "chemical",
+ "label": "Aspirin",
+ "origin": "recorded",
+ "made": "2026-12-30",
+ "identity": {
+  "name": "Aspirin",
+  "category": "object",
+  "kind": "medicine, acetylsalicylic acid",
+  "confidence": 0.95,
+  "couldAlsoBe": [],
+  "wikipediaTitle": "Aspirin",
+  "searchQuery": "Aspirin"
+ },
+ "facts": [
+  {
+   "topic": "hazard",
+   "label": "Hazards",
+   "value": {
+    "shape": "level",
+    "steps": [
+     "Harmless",
+     "Low",
+     "Moderate",
+     "High",
+     "Deadly"
+    ],
+    "at": 2,
+    "tone": "status"
+   },
+   "confidence": 0.85,
+   "detail": "An overdose is dangerous. It thins the blood and can irritate the stomach."
+  },
+  {
+   "topic": "limits",
+   "label": "Limits",
+   "value": {
+    "shape": "text",
+    "text": "Not for children or teenagers with a virus"
+   },
+   "confidence": 0.93
+  },
+  {
+   "topic": "how",
+   "label": "How it works",
+   "value": {
+    "shape": "text",
+    "text": "It stops the body making messengers of pain, fever and swelling."
+   },
+   "confidence": 0.93
+  },
+  {
+   "topic": "specs",
+   "label": "Key figures",
+   "value": {
+    "shape": "text",
+    "text": "300 to 500 mg in a usual tablet"
+   },
+   "confidence": 0.88
+  },
+  {
+   "topic": "history",
+   "label": "Its story",
+   "value": {
+    "shape": "text",
+    "text": "Felix Hoffmann made it in pure form at Bayer in 1897."
+   },
+   "confidence": 0.92
+  },
+  {
+   "topic": "surprise",
+   "label": "Surprising",
+   "value": {
+    "shape": "text",
+    "text": "Willow bark, an ancient remedy, contains a close relative of it."
+   },
+   "confidence": 0.93
+  },
+  {
+   "topic": "technique",
+   "label": "How it is made",
+   "value": {
+    "shape": "text",
+    "text": "Salicylic acid reacts with acetic anhydride, then crystallises as it cools."
+   },
+   "confidence": 0.9
+  },
+  {
+   "topic": "care",
+   "label": "Care",
+   "value": {
+    "shape": "text",
+    "text": "Keep it dry. A smell of vinegar means it is breaking down."
+   },
+   "confidence": 0.92
+  },
+  {
+   "topic": "simple",
+   "label": "In plain words",
+   "value": {
+    "shape": "text",
+    "text": "A medicine that turns down signals for pain and fever."
+   },
+   "confidence": 0.93
+  },
+  {
+   "topic": "analogy",
+   "label": "Think of it as",
+   "value": {
+    "shape": "text",
+    "text": "It turns down the alarm, not the fire"
+   },
+   "confidence": 0.8
+  },
+  {
+   "topic": "myth",
+   "label": "Common mistake",
+   "value": {
+    "shape": "text",
+    "text": "It is not willow bark in a pill, but a changed molecule."
+   },
+   "confidence": 0.85
+  },
+  {
+   "topic": "question",
+   "label": "Ask them",
+   "value": {
+    "shape": "text",
+    "text": "Why do some people take a little daily?"
+   },
+   "confidence": 0.88,
+   "detail": "On a doctor’s advice, because it keeps blood from clotting."
+  },
+  {
+   "topic": "peers",
+   "label": "Close to it",
+   "confidence": 0.6,
+   "value": {
+    "shape": "peers",
+    "peers": [
+     {
+      "name": "Ibuprofen",
+      "note": "Similar, shorter effect on blood",
+      "wikipediaTitle": "Ibuprofen",
+      "image": "/sandbox/img/chemical-near-0.png",
+      "credit": "Wikipedia: Ibuprofen",
+      "creditUrl": "https://en.wikipedia.org/wiki/Ibuprofen"
+     },
+     {
+      "name": "Paracetamol",
+      "note": "Against pain and fever, not swelling",
+      "wikipediaTitle": "Paracetamol",
+      "image": "/sandbox/img/chemical-near-1.png",
+      "credit": "Wikipedia: Paracetamol",
+      "creditUrl": "https://en.wikipedia.org/wiki/Paracetamol"
+     },
+     {
+      "name": "Naproxen",
+      "note": "Works for longer",
+      "wikipediaTitle": "Naproxen",
+      "image": "/sandbox/img/chemical-near-2.png",
+      "credit": "Wikipedia: Naproxen",
+      "creditUrl": "https://en.wikipedia.org/wiki/Naproxen"
+     }
+    ]
+   }
+  },
+  {
+   "topic": "summary",
+   "label": "What it is",
+   "value": {
+    "shape": "text",
+    "text": "Aspirin is the genericized trademark for acetylsalicylic acid (ASA), a nonsteroidal anti-inflammatory drug (NSAID) used to reduce pain, fever, and inflammation, and as an antithrombotic."
+   },
+   "detail": "Aspirin is used to treat inflammatory conditions including Kawasaki disease, pericarditis, and rheumatic fever. Aspirin is also used long term to reduce the chance of heart attack, ischaemic stroke, and blood clots occurring in people considered to be at high risk for such events.",
+   "source": {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Aspirin"
+   },
+   "confidence": 0.95,
+   "retrieved": "2026-12-30"
+  },
+  {
+   "topic": "structure",
+   "label": "Its molecule",
+   "value": {
+    "shape": "molecule",
+    "formula": "C9H8O4",
+    "atoms": [
+     {
+      "symbol": "O",
+      "x": 3.7321,
+      "y": 0.06
+     },
+     {
+      "symbol": "OH",
+      "x": 6.3301,
+      "y": -1.44
+     },
+     {
+      "symbol": "O",
+      "x": 4.5981,
+      "y": -1.44
+     },
+     {
+      "symbol": "O",
+      "x": 2.866,
+      "y": 1.56
+     },
+     {
+      "symbol": "C",
+      "x": 4.5981,
+      "y": 0.56
+     },
+     {
+      "symbol": "C",
+      "x": 5.4641,
+      "y": 0.06
+     },
+     {
+      "symbol": "C",
+      "x": 4.5981,
+      "y": 1.56
+     },
+     {
+      "symbol": "C",
+      "x": 6.3301,
+      "y": 0.56
+     },
+     {
+      "symbol": "C",
+      "x": 5.4641,
+      "y": 2.06
+     },
+     {
+      "symbol": "C",
+      "x": 6.3301,
+      "y": 1.56
+     },
+     {
+      "symbol": "C",
+      "x": 5.4641,
+      "y": -0.94
+     },
+     {
+      "symbol": "C",
+      "x": 2.866,
+      "y": 0.56
+     },
+     {
+      "symbol": "C",
+      "x": 2,
+      "y": 0.06
+     }
+    ],
+    "bonds": [
+     [
+      0,
+      4,
+      1
+     ],
+     [
+      0,
+      11,
+      1
+     ],
+     [
+      1,
+      10,
+      1
+     ],
+     [
+      2,
+      10,
+      2
+     ],
+     [
+      3,
+      11,
+      2
+     ],
+     [
+      4,
+      5,
+      1
+     ],
+     [
+      4,
+      6,
+      2
+     ],
+     [
+      5,
+      7,
+      2
+     ],
+     [
+      5,
+      10,
+      1
+     ],
+     [
+      6,
+      8,
+      1
+     ],
+     [
+      7,
+      9,
+      1
+     ],
+     [
+      8,
+      9,
+      2
+     ],
+     [
+      11,
+      12,
+      1
+     ]
+    ]
+   },
+   "detail": "Formula C9H8O4, 180.16 g/mol. Systematic name: 2-acetyloxybenzoic acid.",
+   "source": {
+    "name": "PubChem",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/compound/2244"
+   },
+   "confidence": 0.97,
+   "retrieved": "2026-12-30"
+  },
+  {
+   "topic": "elements",
+   "label": "Elements by weight",
+   "value": {
+    "shape": "list",
+    "items": [
+     {
+      "name": "Carbon",
+      "share": 60
+     },
+     {
+      "name": "Oxygen",
+      "share": 35.5
+     },
+     {
+      "name": "Hydrogen",
+      "share": 4.5
+     }
+    ]
+   },
+   "detail": "Worked out from the formula.",
+   "source": {
+    "name": "PubChem",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/compound/2244"
+   },
+   "confidence": 0.97,
+   "retrieved": "2026-12-30"
+  },
+  {
+   "topic": "hazard",
+   "label": "Hazard label",
+   "value": {
+    "shape": "level",
+    "steps": [
+     "No signal word",
+     "Warning",
+     "Danger"
+    ],
+    "at": 1,
+    "tone": "status",
+    "note": "Harmful if swallowed."
+   },
+   "detail": "The signal word on the label of the pure substance, by the international GHS rules. A product can contain much less of it.",
+   "source": {
+    "name": "PubChem",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/compound/2244#section=GHS-Classification"
+   },
+   "confidence": 0.93,
+   "retrieved": "2026-12-30"
+  },
+  {
+   "topic": "film",
+   "label": "On film",
+   "source": {
+    "name": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Synthesis_of_Aspirin_Lab_-_NCSSM.webm"
+   },
+   "confidence": 0.93,
+   "value": {
+    "shape": "video",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/96/Synthesis_of_Aspirin_Lab_-_NCSSM.webm/Synthesis_of_Aspirin_Lab_-_NCSSM.webm.240p.vp9.webm",
+    "poster": "/sandbox/img/chemical-film.jpg",
+    "seconds": 336,
+    "credit": "NCSSMDistanceEd, CC BY 3.0",
+    "href": "https://commons.wikimedia.org/wiki/File:Synthesis_of_Aspirin_Lab_-_NCSSM.webm"
+   },
+   "retrieved": "2026-12-30"
+  },
+  {
+   "topic": "maker",
+   "label": "Discovered by",
+   "value": {
+    "shape": "text",
+    "text": "Charles Frédéric Gerhardt, Arthur Eichengrün"
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q18216"
+   },
+   "confidence": 0.9,
+   "retrieved": "2026-12-30"
+  },
+  {
+   "topic": "use",
+   "label": "Used for",
+   "value": {
+    "shape": "list",
+    "items": [
+     {
+      "name": "Medication"
+     },
+     {
+      "name": "WHO essential medicines"
+     }
+    ]
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q18216"
+   },
+   "confidence": 0.9,
+   "retrieved": "2026-12-30"
+  },
+  {
+   "topic": "related",
+   "label": "Connected to",
+   "value": {
+    "shape": "relations",
+    "items": [
+     {
+      "name": "Acetyl",
+      "how": "named after"
+     },
+     {
+      "name": "Filipendula ulmaria",
+      "how": "named after"
+     }
+    ]
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q18216"
+   },
+   "confidence": 0.9,
+   "retrieved": "2026-12-30"
+  }
+ ],
+ "views": [
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Aspirin-B-3D-balls.png/960px-Aspirin-B-3D-balls.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Ben Mills, Public domain",
+   "href": "https://commons.wikimedia.org/wiki/File:Aspirin-B-3D-balls.png",
+   "caption": "Aspirin-B-3D-balls",
+   "exact": true
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Old_Package_of_Aspirin.jpg/960px-Old_Package_of_Aspirin.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Nikolay Komarov, CC BY-SA 4.0",
+   "href": "https://commons.wikimedia.org/wiki/File:Old_Package_of_Aspirin.jpg",
+   "caption": "Old package. \"Export from Germany is prohibited\"",
+   "exact": true
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Bayer_Aspirin_and_store-brand_generic_on_Canadian_drugstore_shelf.jpg/960px-Bayer_Aspirin_and_store-brand_generic_on_Canadian_drugstore_shelf.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Daniel Case, CC BY-SA 3.0",
+   "href": "https://commons.wikimedia.org/wiki/File:Bayer_Aspirin_and_store-brand_generic_on_Canadian_drugstore_shelf.jpg",
+   "caption": "Bayer Aspirin and store-brand generic on Canadian drugstore shelf",
+   "exact": true
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Bayer_and_store-brand_aspirin_containers_on_US_drugstore_shelf.jpg/960px-Bayer_and_store-brand_aspirin_containers_on_US_drugstore_shelf.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Daniel Case, CC BY-SA 3.0",
+   "href": "https://commons.wikimedia.org/wiki/File:Bayer_and_store-brand_aspirin_containers_on_US_drugstore_shelf.jpg",
+   "caption": "Bayer and store-brand aspirin containers on US drugstore shelf",
+   "exact": true
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Acetylsalicylic_acid.jpg/960px-Acetylsalicylic_acid.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Oxetane lacx, CC BY 4.0",
+   "href": "https://commons.wikimedia.org/wiki/File:Acetylsalicylic_acid.jpg",
+   "caption": "Acetylsalicylic acid",
+   "exact": false
+  }
+ ],
+ "figure": {
+  "paths": [
+   "M256.875 16A30 30 0 0 0 226 46a30 30 0 0 0 60 0a30 30 0 0 0-29.125-30m-45 75A30 30 0 0 0 181 121a30 30 0 0 0 60 0a30 30 0 0 0-29.125-30m74.563 30A15 15 0 0 0 271 136a15 15 0 0 0 30 0a15 15 0 0 0-14.563-15zm-30 45A15 15 0 0 0 241 181a15 15 0 0 0 30 0a15 15 0 0 0-14.563-15zM196 196c-45 0-15 30 0 45c0 150-120 225-120 255h360c0-30-120-105-120-255c15-15 45-45 0-45c-15 0-30 15-60 15s-45-15-60-15"
+  ],
+  "credit": "Game-icons.net, CC BY 3.0",
+  "href": "https://icon-sets.iconify.design/game-icons/acid/"
+ },
+ "photo": "/sandbox/img/chemical.jpg",
+ "credit": "Photo: Wellcome Collection, CC BY 4.0",
+ "creditUrl": "https://commons.wikimedia.org/wiki/File:Box_of_aspirin_tablets,_London,_England,_1949-1966_Wellcome_L0058543.jpg"
+}

@@ -1,0 +1,17 @@
+node_modules
+dist
+dist-sandbox
+.env
+.env.*
+!.env.example
+.cache
+e2e/shots
+# Films of your own are tested too, but only these may be shared.
+e2e/clips/*
+!e2e/clips/crossing.mp4
+!e2e/clips/with-sound.mp4
+*.log
+public/mediapipe
+.claude/settings.local.json
+.DS_Store
+Thumbs.db

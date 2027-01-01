@@ -1,0 +1,794 @@
+{
+ "id": "moka",
+ "label": "Moka pot",
+ "photo": "/demo/moka.jpg",
+ "credit": "Photo: Alexandre Albore, public domain (sides extended)",
+ "creditUrl": "https://commons.wikimedia.org/wiki/File:Macchinetta.jpg",
+ "target": {
+  "x": 0.342,
+  "y": 0.143,
+  "w": 0.386,
+  "h": 0.73
+ },
+ "events": [
+  {
+   "t": "identity",
+   "identity": {
+    "name": "Moka pot",
+    "category": "object",
+    "kind": "stovetop coffee maker",
+    "confidence": 0.96,
+    "couldAlsoBe": [
+     "Percolator"
+    ],
+    "wikipediaTitle": "Moka pot",
+    "searchQuery": "moka pot"
+   },
+   "ms": 650
+  },
+  {
+   "t": "source",
+   "id": "wikipedia",
+   "name": "Wikipedia",
+   "gives": "What it is",
+   "state": "working",
+   "ms": 670
+  },
+  {
+   "t": "source",
+   "id": "wikidata",
+   "name": "Wikidata",
+   "gives": "Maker, dates, materials, size",
+   "state": "working",
+   "ms": 670
+  },
+  {
+   "t": "source",
+   "id": "commons",
+   "name": "Wikimedia Commons",
+   "gives": "More pictures of it",
+   "state": "working",
+   "ms": 670
+  },
+  {
+   "t": "source",
+   "id": "commons-film",
+   "name": "Wikimedia Commons",
+   "gives": "Film",
+   "state": "working",
+   "ms": 670
+  },
+  {
+   "t": "facts",
+   "facts": [
+    {
+     "topic": "parts",
+     "label": "Parts",
+     "confidence": 0.9,
+     "value": {
+      "shape": "parts",
+      "parts": [
+       {
+        "name": "Lid",
+        "role": "Lifts to show when coffee starts to flow",
+        "x": 0.501,
+        "y": 0.171
+       },
+       {
+        "name": "Spout",
+        "role": "Pours the finished coffee",
+        "x": 0.36,
+        "y": 0.268
+       },
+       {
+        "name": "Upper chamber",
+        "role": "Coffee rises up a central column and collects here",
+        "x": 0.5,
+        "y": 0.35
+       },
+       {
+        "name": "Handle",
+        "role": "Plastic, so it stays cool enough to hold",
+        "x": 0.7,
+        "y": 0.42
+       },
+       {
+        "name": "Waist",
+        "role": "Screws tight on a gasket. The ground coffee sits inside",
+        "x": 0.5,
+        "y": 0.54
+       },
+       {
+        "name": "Boiler",
+        "role": "Water heats here until pressure pushes it upward",
+        "x": 0.5,
+        "y": 0.74
+       }
+      ]
+     }
+    }
+   ],
+   "ms": 870
+  },
+  {
+   "t": "facts",
+   "facts": [
+    {
+     "topic": "how",
+     "label": "How it works",
+     "value": {
+      "shape": "text",
+      "text": "Heat builds pressure, which drives water up through the coffee."
+     },
+     "confidence": 0.95
+    }
+   ],
+   "ms": 950
+  },
+  {
+   "t": "facts",
+   "facts": [
+    {
+     "topic": "hazard",
+     "label": "Hazards",
+     "value": {
+      "shape": "level",
+      "steps": [
+       "Harmless",
+       "Low",
+       "Moderate",
+       "High",
+       "Deadly"
+      ],
+      "at": 2,
+      "tone": "status"
+     },
+     "confidence": 0.85,
+     "detail": "Hot water under pressure. Let it cool before unscrewing it, and keep the safety valve clear."
+    }
+   ],
+   "ms": 1010
+  },
+  {
+   "t": "facts",
+   "facts": [
+    {
+     "topic": "materials",
+     "label": "Made of",
+     "value": {
+      "shape": "list",
+      "items": [
+       {
+        "name": "Aluminium"
+       },
+       {
+        "name": "Plastic"
+       },
+       {
+        "name": "Rubber"
+       }
+      ]
+     },
+     "confidence": 0.85,
+     "detail": "Steel versions exist too, and those work on induction hobs."
+    }
+   ],
+   "ms": 1070
+  },
+  {
+   "t": "facts",
+   "facts": [
+    {
+     "topic": "care",
+     "label": "Care",
+     "value": {
+      "shape": "text",
+      "text": "Rinse with water only. A dishwasher dulls and pits the aluminium."
+     },
+     "confidence": 0.88
+    }
+   ],
+   "ms": 1130
+  },
+  {
+   "t": "facts",
+   "facts": [
+    {
+     "topic": "summary",
+     "label": "What it is",
+     "value": {
+      "shape": "text",
+      "text": "The moka pot is a stove-top or electric coffee maker that brews coffee by passing hot water driven by vapor pressure and heat-driven gas expansion through ground coffee."
+     },
+     "detail": "Named after the Yemeni city of Mokha, it was popularized by Italian aluminum vendor Alfonso Bialetti and his son Renato starting from 1933. Bialetti Industries continues to produce the original model under the trade name \"Moka Express\". Spreading from Italy, the moka pot is today most commonly used in Europe, Latin America, and Australia.",
+     "source": {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Moka_pot"
+     },
+     "confidence": 0.95,
+     "retrieved": "2026-12-30"
+    },
+    {
+     "topic": "timeline",
+     "label": "Through time",
+     "value": {
+      "shape": "timeline",
+      "moments": [
+       {
+        "year": 1933,
+        "text": "Named after the Yemeni city of Mokha, it was popularized by Italian aluminum vendor Alfonso Bialetti and his son Renato starting from 1933.",
+        "source": {
+         "name": "Wikipedia",
+         "url": "https://en.wikipedia.org/wiki/Moka_pot"
+        }
+       }
+      ]
+     },
+     "source": {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Moka_pot"
+     },
+     "confidence": 0.9,
+     "retrieved": "2026-12-30"
+    }
+   ],
+   "ms": 1170
+  },
+  {
+   "t": "facts",
+   "facts": [
+    {
+     "topic": "size",
+     "label": "Size",
+     "value": {
+      "shape": "size",
+      "metres": 0.2,
+      "axis": "height"
+     },
+     "confidence": 0.6
+    }
+   ],
+   "ms": 1190
+  },
+  {
+   "t": "facts",
+   "facts": [
+    {
+     "topic": "price",
+     "label": "Price",
+     "value": {
+      "shape": "range",
+      "low": 25,
+      "high": 45,
+      "unit": "USD"
+     },
+     "confidence": 0.6,
+     "detail": "For a three-cup pot from a known maker."
+    }
+   ],
+   "ms": 1250
+  },
+  {
+   "t": "facts",
+   "facts": [
+    {
+     "topic": "history",
+     "label": "Its story",
+     "value": {
+      "shape": "text",
+      "text": "Alfonso Bialetti launched it in 1933."
+     },
+     "confidence": 0.9
+    }
+   ],
+   "ms": 1310
+  },
+  {
+   "t": "source",
+   "id": "wikipedia",
+   "name": "Wikipedia",
+   "gives": "What it is",
+   "state": "ok",
+   "ms": 1340
+  },
+  {
+   "t": "facts",
+   "facts": [
+    {
+     "topic": "surprise",
+     "label": "Surprising",
+     "value": {
+      "shape": "text",
+      "text": "In 2016, Renato Bialetti’s ashes were placed in a giant moka pot."
+     },
+     "confidence": 0.9
+    }
+   ],
+   "ms": 1370
+  },
+  {
+   "t": "facts",
+   "facts": [
+    {
+     "topic": "culture",
+     "label": "What it means to people",
+     "value": {
+      "shape": "text",
+      "text": "The everyday coffee of Italian homes, where many families own several sizes."
+     },
+     "confidence": 0.85
+    }
+   ],
+   "ms": 1430
+  },
+  {
+   "t": "facts",
+   "facts": [
+    {
+     "topic": "encounter",
+     "label": "Good to know",
+     "value": {
+      "shape": "text",
+      "text": "Fill water to just below the valve, and never press the coffee."
+     },
+     "confidence": 0.9
+    }
+   ],
+   "ms": 1490
+  },
+  {
+   "t": "views",
+   "views": [
+    {
+     "src": "/demo/img/moka-view-0.png",
+     "credit": "Bialetti Industrie, CC BY-SA 4.0",
+     "href": "https://commons.wikimedia.org/wiki/File:Moka_Express_Bialetti.png",
+     "caption": "Moka Express Bialetti",
+     "exact": false
+    },
+    {
+     "src": "/demo/img/moka-view-1.jpg",
+     "credit": "Jordon Smith, CC BY 3.0",
+     "href": "https://commons.wikimedia.org/wiki/File:Moka_brewing.jpg",
+     "caption": "Moka brewing",
+     "exact": false
+    },
+    {
+     "src": "/demo/img/moka-view-2.jpg",
+     "credit": "Jamesjsimon at English Wikipedia, Public domain",
+     "href": "https://commons.wikimedia.org/wiki/File:Moka_crema1.JPG",
+     "caption": "Moka crema1",
+     "exact": false
+    },
+    {
+     "src": "/demo/img/moka-view-3.jpg",
+     "credit": "Bialetti, CC BY-SA 4.0",
+     "href": "https://commons.wikimedia.org/wiki/File:Componenti_della_Moka.jpg",
+     "caption": "Disassembled Bialetti Moka Express, showing (bottom to top) the bottom chamber (boiler)…",
+     "exact": false
+    },
+    {
+     "src": "/demo/img/moka-view-4.jpg",
+     "credit": "Takeaway, CC BY-SA 4.0",
+     "href": "https://commons.wikimedia.org/wiki/File:2015_0826_Bialettis_Boon_Den_Haag.jpg",
+     "caption": "2015 0826 Bialettis Boon Den Haag",
+     "exact": false
+    }
+   ],
+   "ms": 1510
+  },
+  {
+   "t": "facts",
+   "facts": [
+    {
+     "topic": "form",
+     "label": "Shape and texture",
+     "value": {
+      "shape": "text",
+      "text": "Eight flat sides and a narrow waist"
+     },
+     "confidence": 0.9
+    }
+   ],
+   "ms": 1550
+  },
+  {
+   "t": "facts",
+   "facts": [
+    {
+     "topic": "technique",
+     "label": "How it is made",
+     "value": {
+      "shape": "text",
+      "text": "Cast in aluminium, then polished along each flat side."
+     },
+     "confidence": 0.8
+    }
+   ],
+   "ms": 1610
+  },
+  {
+   "t": "facts",
+   "facts": [
+    {
+     "topic": "style",
+     "label": "Style",
+     "value": {
+      "shape": "text",
+      "text": "Italian Art Deco"
+     },
+     "confidence": 0.85
+    }
+   ],
+   "ms": 1670
+  },
+  {
+   "t": "source",
+   "id": "commons",
+   "name": "Wikimedia Commons",
+   "gives": "More pictures of it",
+   "state": "ok",
+   "ms": 1680
+  },
+  {
+   "t": "facts",
+   "facts": [
+    {
+     "topic": "influences",
+     "label": "Influences",
+     "value": {
+      "shape": "text",
+      "text": "Often said to borrow its idea from old washing boilers."
+     },
+     "confidence": 0.7
+    }
+   ],
+   "ms": 1730
+  },
+  {
+   "t": "facts",
+   "facts": [
+    {
+     "topic": "remake",
+     "label": "Make your own",
+     "value": {
+      "shape": "sequence",
+      "items": [
+       "Draw two octagons, joined at a narrow waist.",
+       "Split each half into eight flat panels.",
+       "Shade neighbouring panels in different greys."
+      ]
+     },
+     "confidence": 0.8
+    }
+   ],
+   "ms": 1790
+  },
+  {
+   "t": "facts",
+   "facts": [
+    {
+     "topic": "film",
+     "label": "On film",
+     "source": {
+      "name": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Brewing_Coffee_with_Moka_Alessi_and_Peugeot_Bresil_Mill_-_ASMR_Coffee_Making.webm"
+     },
+     "confidence": 0.93,
+     "value": {
+      "shape": "video",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/c5/Brewing_Coffee_with_Moka_Alessi_and_Peugeot_Bresil_Mill_-_ASMR_Coffee_Making.webm/Brewing_Coffee_with_Moka_Alessi_and_Peugeot_Bresil_Mill_-_ASMR_Coffee_Making.webm.240p.vp9.webm",
+      "poster": "/demo/img/moka-film.jpg",
+      "seconds": 301,
+      "credit": "Shokuiku Cuisine, CC BY 3.0",
+      "href": "https://commons.wikimedia.org/wiki/File:Brewing_Coffee_with_Moka_Alessi_and_Peugeot_Bresil_Mill_-_ASMR_Coffee_Making.webm"
+     },
+     "retrieved": "2026-12-30"
+    }
+   ],
+   "ms": 1850
+  },
+  {
+   "t": "facts",
+   "facts": [
+    {
+     "topic": "specs",
+     "label": "Key figures",
+     "value": {
+      "shape": "text",
+      "text": "Brews at 1 to 2 bar"
+     },
+     "confidence": 0.8
+    }
+   ],
+   "ms": 1850
+  },
+  {
+   "t": "facts",
+   "facts": [
+    {
+     "topic": "limits",
+     "label": "Limits",
+     "value": {
+      "shape": "text",
+      "text": "No induction without an adapter"
+     },
+     "confidence": 0.9
+    }
+   ],
+   "ms": 1910
+  },
+  {
+   "t": "facts",
+   "facts": [
+    {
+     "topic": "rules",
+     "label": "Rules",
+     "value": {
+      "shape": "text",
+      "text": "Must meet EU food contact rules"
+     },
+     "confidence": 0.85
+    }
+   ],
+   "ms": 1970
+  },
+  {
+   "t": "source",
+   "id": "commons-film",
+   "name": "Wikimedia Commons",
+   "gives": "Film",
+   "state": "ok",
+   "ms": 2020
+  },
+  {
+   "t": "facts",
+   "facts": [
+    {
+     "topic": "authenticity",
+     "label": "Is it genuine?",
+     "value": {
+      "shape": "text",
+      "text": "A genuine Bialetti shows a little man with a moustache."
+     },
+     "confidence": 0.85
+    }
+   ],
+   "ms": 2030
+  },
+  {
+   "t": "facts",
+   "facts": [
+    {
+     "topic": "condition",
+     "label": "Condition",
+     "value": {
+      "shape": "text",
+      "text": "Check the valve and gasket, and look for pitting inside."
+     },
+     "confidence": 0.88
+    }
+   ],
+   "ms": 2090
+  },
+  {
+   "t": "facts",
+   "facts": [
+    {
+     "topic": "demand",
+     "label": "Demand",
+     "value": {
+      "shape": "text",
+      "text": "Ordinary used pots sell for little"
+     },
+     "confidence": 0.7
+    }
+   ],
+   "ms": 2150
+  },
+  {
+   "t": "facts",
+   "facts": [
+    {
+     "topic": "maker",
+     "label": "Made by",
+     "value": {
+      "shape": "text",
+      "text": "Alfonso Bialetti"
+     },
+     "source": {
+      "name": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q1054566"
+     },
+     "confidence": 0.9,
+     "retrieved": "2026-12-29"
+    },
+    {
+     "topic": "since",
+     "label": "Around since",
+     "value": {
+      "shape": "quantity",
+      "amount": 1933,
+      "unit": "year"
+     },
+     "detail": "That is 93 years ago.",
+     "source": {
+      "name": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q1054566"
+     },
+     "confidence": 0.9,
+     "retrieved": "2026-12-29"
+    },
+    {
+     "topic": "timeline",
+     "label": "Through time",
+     "value": {
+      "shape": "timeline",
+      "moments": [
+       {
+        "year": 1933,
+        "text": "Created",
+        "source": {
+         "name": "Wikidata",
+         "url": "https://www.wikidata.org/wiki/Q1054566"
+        }
+       }
+      ]
+     },
+     "source": {
+      "name": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q1054566"
+     },
+     "confidence": 0.9,
+     "retrieved": "2026-12-29"
+    }
+   ],
+   "ms": 2190
+  },
+  {
+   "t": "facts",
+   "facts": [
+    {
+     "topic": "simple",
+     "label": "In plain words",
+     "value": {
+      "shape": "text",
+      "text": "Steam pressure pushes hot water up through the coffee."
+     },
+     "confidence": 0.95
+    }
+   ],
+   "ms": 2210
+  },
+  {
+   "t": "facts",
+   "facts": [
+    {
+     "topic": "analogy",
+     "label": "Think of it as",
+     "value": {
+      "shape": "text",
+      "text": "Like a squeezed bottle with a straw"
+     },
+     "confidence": 0.9
+    }
+   ],
+   "ms": 2270
+  },
+  {
+   "t": "facts",
+   "facts": [
+    {
+     "topic": "myth",
+     "label": "Common mistake",
+     "value": {
+      "shape": "text",
+      "text": "It does not make true espresso. The pressure is several times lower."
+     },
+     "confidence": 0.92
+    }
+   ],
+   "ms": 2330
+  },
+  {
+   "t": "source",
+   "id": "wikidata",
+   "name": "Wikidata",
+   "gives": "Maker, dates, materials, size",
+   "state": "ok",
+   "ms": 2360
+  },
+  {
+   "t": "facts",
+   "facts": [
+    {
+     "topic": "question",
+     "label": "Ask them",
+     "value": {
+      "shape": "text",
+      "text": "Why does it gurgle at the end?"
+     },
+     "confidence": 0.9,
+     "detail": "The water has run out, so steam is coming up the tube instead."
+    }
+   ],
+   "ms": 2390
+  },
+  {
+   "t": "facts",
+   "facts": [
+    {
+     "topic": "peers",
+     "label": "Alternatives",
+     "confidence": 0.6,
+     "value": {
+      "shape": "peers",
+      "axis": {
+       "label": "price",
+       "unit": "USD",
+       "better": "low"
+      },
+      "peers": [
+       {
+        "name": "Percolator",
+        "note": "Cycles the water",
+        "value": 35,
+        "wikipediaTitle": "Coffee percolator",
+        "image": "/demo/img/moka-near-0.jpg",
+        "credit": "Wikipedia: Coffee percolator",
+        "creditUrl": "https://en.wikipedia.org/wiki/Coffee_percolator"
+       },
+       {
+        "name": "French press",
+        "note": "Fuller body",
+        "value": 30,
+        "wikipediaTitle": "French press",
+        "image": "/demo/img/moka-near-1.jpg",
+        "credit": "Wikipedia: French press",
+        "creditUrl": "https://en.wikipedia.org/wiki/French_press"
+       },
+       {
+        "name": "AeroPress",
+        "note": "Quick to clean",
+        "value": 40,
+        "wikipediaTitle": "AeroPress",
+        "image": "/demo/img/moka-near-2.jpg",
+        "credit": "Wikipedia: AeroPress",
+        "creditUrl": "https://en.wikipedia.org/wiki/AeroPress"
+       },
+       {
+        "name": "Vacuum coffee maker",
+        "note": "A show at the table",
+        "value": 70,
+        "wikipediaTitle": "Vacuum coffee maker",
+        "image": "/demo/img/moka-near-3.png",
+        "credit": "Wikipedia: Vacuum coffee maker",
+        "creditUrl": "https://en.wikipedia.org/wiki/Vacuum_coffee_maker"
+       }
+      ]
+     }
+    }
+   ],
+   "ms": 2450
+  },
+  {
+   "t": "facts",
+   "facts": [
+    {
+     "topic": "collecting",
+     "label": "Rarity",
+     "value": {
+      "shape": "text",
+      "text": "Common. Early models interest collectors."
+     },
+     "confidence": 0.75
+    }
+   ],
+   "ms": 2510
+  },
+  {
+   "t": "done",
+   "ms": 2560
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "id": "unknown",
+ "label": "Handmade vase",
+ "origin": "recorded",
+ "made": "2026-12-30",
+ "identity": {
+  "name": "Handmade stoneware vase",
+  "category": "object",
+  "kind": "one of a kind",
+  "confidence": 0.72,
+  "couldAlsoBe": [],
+  "searchQuery": "Handmade stoneware vase"
+ },
+ "facts": [
+  {
+   "topic": "maker",
+   "label": "Made by",
+   "value": {
+    "shape": "text",
+    "text": "Ian Sprague"
+   },
+   "source": {
+    "name": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Ian_Sprague_spheroidal_stoneware_vase_St_Kilda_1-12-2015.jpg"
+   },
+   "confidence": 0.85
+  },
+  {
+   "topic": "materials",
+   "label": "Made of",
+   "value": {
+    "shape": "list",
+    "items": [
+     {
+      "name": "Coarse stoneware clay"
+     },
+     {
+      "name": "Iron-rich slip"
+     },
+     {
+      "name": "Ash glaze"
+     }
+    ]
+   },
+   "confidence": 0.65
+  },
+  {
+   "topic": "size",
+   "label": "Size",
+   "value": {
+    "shape": "size",
+    "metres": 0.25,
+    "axis": "height",
+    "across": 0.26
+   },
+   "confidence": 0.4
+  },
+  {
+   "topic": "technique",
+   "label": "How it is made",
+   "value": {
+    "shape": "text",
+    "text": "Built by hand, then scored with a tool through the wet clay."
+   },
+   "confidence": 0.65
+  },
+  {
+   "topic": "form",
+   "label": "Shape and texture",
+   "value": {
+    "shape": "text",
+    "text": "Round and heavy, with a small mouth"
+   },
+   "confidence": 0.85
+  }
+ ],
+ "views": [],
+ "figure": null,
+ "photo": "/sandbox/img/unknown.jpg",
+ "credit": "Photo: Eric Timewell, CC BY-SA 4.0",
+ "creditUrl": "https://commons.wikimedia.org/wiki/File:Ian_Sprague_spheroidal_stoneware_vase_St_Kilda_1-12-2015.jpg"
+}

@@ -1,0 +1,489 @@
+{
+ "id": "building",
+ "label": "Eiffel Tower",
+ "origin": "recorded",
+ "made": "2026-12-30",
+ "identity": {
+  "name": "Eiffel Tower",
+  "category": "object",
+  "kind": "iron lattice tower",
+  "confidence": 0.95,
+  "couldAlsoBe": [],
+  "wikipediaTitle": "Eiffel Tower",
+  "searchQuery": "Eiffel Tower"
+ },
+ "facts": [
+  {
+   "topic": "history",
+   "label": "Its story",
+   "value": {
+    "shape": "text",
+    "text": "Built for the World’s Fair of 1889, to stand 20 years."
+   },
+   "confidence": 0.93
+  },
+  {
+   "topic": "surprise",
+   "label": "Surprising",
+   "value": {
+    "shape": "text",
+    "text": "It is up to 15 cm taller in summer."
+   },
+   "confidence": 0.92
+  },
+  {
+   "topic": "culture",
+   "label": "What it means to people",
+   "value": {
+    "shape": "text",
+    "text": "Artists protested against it in 1887. Now it stands for Paris."
+   },
+   "confidence": 0.92
+  },
+  {
+   "topic": "how",
+   "label": "How it works",
+   "value": {
+    "shape": "text",
+    "text": "Its curved legs carry the wind straight into the ground."
+   },
+   "confidence": 0.9
+  },
+  {
+   "topic": "specs",
+   "label": "Key figures",
+   "value": {
+    "shape": "text",
+    "text": "18,000 parts, 2.5 million rivets"
+   },
+   "confidence": 0.92
+  },
+  {
+   "topic": "care",
+   "label": "Care",
+   "value": {
+    "shape": "text",
+    "text": "Repainted by hand about every seven years, against rust."
+   },
+   "confidence": 0.9
+  },
+  {
+   "topic": "technique",
+   "label": "How it is made",
+   "value": {
+    "shape": "text",
+    "text": "Every part was drawn and drilled in a workshop, then riveted together."
+   },
+   "confidence": 0.92
+  },
+  {
+   "topic": "form",
+   "label": "Shape and texture",
+   "value": {
+    "shape": "text",
+    "text": "Four legs that curve into one spire"
+   },
+   "confidence": 0.92
+  },
+  {
+   "topic": "simple",
+   "label": "In plain words",
+   "value": {
+    "shape": "text",
+    "text": "A very tall iron frame that the wind blows through."
+   },
+   "confidence": 0.92
+  },
+  {
+   "topic": "analogy",
+   "label": "Think of it as",
+   "value": {
+    "shape": "text",
+    "text": "Melted over its base, only 6 cm thick"
+   },
+   "confidence": 0.8
+  },
+  {
+   "topic": "myth",
+   "label": "Common mistake",
+   "value": {
+    "shape": "text",
+    "text": "Gustave Eiffel did not draw it first. Two of his engineers did."
+   },
+   "confidence": 0.92
+  },
+  {
+   "topic": "encounter",
+   "label": "Good to know",
+   "value": {
+    "shape": "text",
+    "text": "Book the lift ahead, or take the stairs to the second floor."
+   },
+   "confidence": 0.88
+  },
+  {
+   "topic": "peers",
+   "label": "Alternatives",
+   "confidence": 0.6,
+   "value": {
+    "shape": "peers",
+    "axis": {
+     "topic": "size",
+     "label": "height",
+     "unit": "m",
+     "better": "high"
+    },
+    "self": 330,
+    "peers": [
+     {
+      "name": "Tokyo Tower",
+      "note": "Modelled on it",
+      "value": 333,
+      "wikipediaTitle": "Tokyo Tower",
+      "image": "/sandbox/img/building-near-0.jpg",
+      "credit": "Wikipedia: Tokyo Tower",
+      "creditUrl": "https://en.wikipedia.org/wiki/Tokyo_Tower"
+     },
+     {
+      "name": "Blackpool Tower",
+      "note": "Inspired by it in 1894",
+      "value": 158,
+      "wikipediaTitle": "Blackpool Tower",
+      "image": "/sandbox/img/building-near-1.jpg",
+      "credit": "Wikipedia: Blackpool Tower",
+      "creditUrl": "https://en.wikipedia.org/wiki/Blackpool_Tower"
+     },
+     {
+      "name": "CN Tower",
+      "note": "Concrete",
+      "value": 553,
+      "wikipediaTitle": "CN Tower",
+      "image": "/sandbox/img/building-near-2.png",
+      "credit": "Wikipedia: CN Tower",
+      "creditUrl": "https://en.wikipedia.org/wiki/CN_Tower"
+     },
+     {
+      "name": "Statue of Liberty",
+      "note": "Has a frame by Eiffel",
+      "value": 93,
+      "wikipediaTitle": "Statue of Liberty",
+      "image": "/sandbox/img/building-near-3.jpg",
+      "credit": "Wikipedia: Statue of Liberty",
+      "creditUrl": "https://en.wikipedia.org/wiki/Statue_of_Liberty"
+     }
+    ]
+   }
+  },
+  {
+   "topic": "summary",
+   "label": "What it is",
+   "value": {
+    "shape": "text",
+    "text": "The Eiffel Tower is a lattice tower on the Champ de Mars in Paris, France."
+   },
+   "detail": "It is named after the engineer Gustave Eiffel, whose company designed and built the tower from 1887 to 1889. Locally nicknamed \"La dame de fer\" (French for \"Iron Lady\") for its use of wrought iron, it was constructed as the centrepiece of the 1889 World's Fair, and to crown the centennial anniversary of the French Revolution.",
+   "source": {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Eiffel_Tower"
+   },
+   "confidence": 0.95,
+   "retrieved": "2026-12-30"
+  },
+  {
+   "topic": "timeline",
+   "label": "Through time",
+   "value": {
+    "shape": "timeline",
+    "moments": [
+     {
+      "year": 1887,
+      "text": "It is named after the engineer Gustave Eiffel, whose company designed and built the tower from 1887 to 1889.",
+      "source": {
+       "name": "Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Eiffel_Tower"
+      }
+     },
+     {
+      "year": 1964,
+      "text": "It was designated a monument historique in 1964, and was named part of a UNESCO World Heritage Site (\"Paris, Banks of the Seine\") in 1991.",
+      "source": {
+       "name": "Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Eiffel_Tower"
+      }
+     },
+     {
+      "year": 2015,
+      "text": "The Eiffel Tower is the most visited monument with an entrance fee in the world: 6.91 million people ascended it in 2015.",
+      "source": {
+       "name": "Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Eiffel_Tower"
+      }
+     },
+     {
+      "year": 2022,
+      "text": "The tower received 5,889,000 visitors in 2022.",
+      "source": {
+       "name": "Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Eiffel_Tower"
+      }
+     }
+    ]
+   },
+   "source": {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Eiffel_Tower"
+   },
+   "confidence": 0.9,
+   "retrieved": "2026-12-30"
+  },
+  {
+   "topic": "film",
+   "label": "On film",
+   "source": {
+    "name": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Eiffel_Tower_Drone_4k-Qx_c1X3zfEc-313-251.webm"
+   },
+   "confidence": 0.93,
+   "value": {
+    "shape": "video",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/90/Eiffel_Tower_Drone_4k-Qx_c1X3zfEc-313-251.webm/Eiffel_Tower_Drone_4k-Qx_c1X3zfEc-313-251.webm.240p.vp9.webm",
+    "poster": "/sandbox/img/building-film.jpg",
+    "seconds": 306,
+    "credit": "the Dronalist, CC BY 3.0",
+    "href": "https://commons.wikimedia.org/wiki/File:Eiffel_Tower_Drone_4k-Qx_c1X3zfEc-313-251.webm"
+   },
+   "retrieved": "2026-12-30"
+  },
+  {
+   "topic": "maker",
+   "label": "Designed by",
+   "value": {
+    "shape": "text",
+    "text": "Stéphen Sauvestre"
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q243"
+   },
+   "confidence": 0.9,
+   "retrieved": "2026-12-30"
+  },
+  {
+   "topic": "materials",
+   "label": "Made of",
+   "value": {
+    "shape": "list",
+    "items": [
+     {
+      "name": "Wrought iron"
+     },
+     {
+      "name": "Steel"
+     },
+     {
+      "name": "Puddled iron"
+     }
+    ]
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q243"
+   },
+   "confidence": 0.9,
+   "retrieved": "2026-12-30"
+  },
+  {
+   "topic": "use",
+   "label": "Used for",
+   "value": {
+    "shape": "list",
+    "items": [
+     {
+      "name": "Tourist attraction"
+     }
+    ]
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q243"
+   },
+   "confidence": 0.9,
+   "retrieved": "2026-12-30"
+  },
+  {
+   "topic": "since",
+   "label": "Around since",
+   "value": {
+    "shape": "quantity",
+    "amount": 1887,
+    "unit": "year"
+   },
+   "detail": "That is 139 years ago.",
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q243"
+   },
+   "confidence": 0.9,
+   "retrieved": "2026-12-30"
+  },
+  {
+   "topic": "timeline",
+   "label": "Through time",
+   "value": {
+    "shape": "timeline",
+    "moments": [
+     {
+      "year": 1887,
+      "text": "Created",
+      "source": {
+       "name": "Wikidata",
+       "url": "https://www.wikidata.org/wiki/Q243"
+      }
+     },
+     {
+      "year": 1889,
+      "text": "Opened",
+      "source": {
+       "name": "Wikidata",
+       "url": "https://www.wikidata.org/wiki/Q243"
+      }
+     }
+    ]
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q243"
+   },
+   "confidence": 0.9,
+   "retrieved": "2026-12-30"
+  },
+  {
+   "topic": "related",
+   "label": "Connected to",
+   "value": {
+    "shape": "relations",
+    "items": [
+     {
+      "name": "Stéphen Sauvestre",
+      "how": "architect"
+     },
+     {
+      "name": "Gustave Eiffel",
+      "how": "named after"
+     },
+     {
+      "name": "Government of the French Republic",
+      "how": "owned by"
+     },
+     {
+      "name": "Municipality of Paris",
+      "how": "owned by"
+     },
+     {
+      "name": "Banks of the Seine",
+      "how": "part of"
+     }
+    ]
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q243"
+   },
+   "confidence": 0.9,
+   "retrieved": "2026-12-30"
+  },
+  {
+   "topic": "place",
+   "label": "Where it stands",
+   "value": {
+    "shape": "point",
+    "lat": 48.858296,
+    "lon": 2.294479,
+    "name": "7th arrondissement of Paris, France"
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q243"
+   },
+   "confidence": 0.9,
+   "retrieved": "2026-12-30"
+  },
+  {
+   "topic": "size",
+   "label": "Height",
+   "value": {
+    "shape": "size",
+    "metres": 330,
+    "axis": "height"
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q243"
+   },
+   "confidence": 0.9,
+   "retrieved": "2026-12-30"
+  },
+  {
+   "topic": "weight",
+   "label": "Weight",
+   "value": {
+    "shape": "quantity",
+    "amount": 10100,
+    "unit": "tonnes"
+   },
+   "source": {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q243"
+   },
+   "confidence": 0.9,
+   "retrieved": "2026-12-30"
+  }
+ ],
+ "views": [
+  {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/5/53/Maurice_koechlin_pylone.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "credit": "Maurice Koechlin, Émile Nouguier, Public domain",
+   "href": "https://commons.wikimedia.org/wiki/File:Maurice_koechlin_pylone.jpg",
+   "caption": "First drawing of the Eiffel Tower by Maurice Koechlin including size comparison with…",
+   "exact": true
+  },
+  {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/3/36/Les_fondations_de_la_Tour_Eiffel%2C_ma%C3%A7onneries.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "credit": "Pierre Petit, Public domain",
+   "href": "https://commons.wikimedia.org/wiki/File:Les_fondations_de_la_Tour_Eiffel,_ma%C3%A7onneries.jpg",
+   "caption": "Foundations of the Eiffel Tower, photographed in 1887",
+   "exact": true
+  },
+  {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/7/76/Georges_Garen_embrasement_tour_Eiffel.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "credit": "Georges Garen, Public domain",
+   "href": "https://commons.wikimedia.org/wiki/File:Georges_Garen_embrasement_tour_Eiffel.jpg",
+   "caption": "Illumination of the tower at night during the exposition; painted by Georges Garen…",
+   "exact": true
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Tour_Eiffel_Wikimedia_Commons_%28cropped%29.jpg/960px-Tour_Eiffel_Wikimedia_Commons_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Benh LIEU SONG, Public domain",
+   "href": "https://commons.wikimedia.org/wiki/File:Tour_Eiffel_Wikimedia_Commons_(cropped).jpg",
+   "caption": "Tour Eiffel Wikimedia Commons (cropped)",
+   "exact": false
+  },
+  {
+   "src": "https://upload.wikimedia.org/wikipedia/commons/9/97/Construction_tour_eiffel.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "credit": "Public domain",
+   "href": "https://commons.wikimedia.org/wiki/File:Construction_tour_eiffel.JPG",
+   "caption": "Construction tour eiffel",
+   "exact": false
+  }
+ ],
+ "figure": {
+  "paths": [
+   "M8.21 17c.44-.85.85-1.84 1.23-3H9v-2h1c.61-2.6 1-5.87 1-10h2c0 4.13.4 7.4 1 10h1v2h-.44c.38 1.16.79 2.15 1.23 3H17v2l2 3h-2.42c-.77-1.76-2.53-3-4.58-3s-3.81 1.24-4.58 3H5l2-3l-.03-2zm4.38-3h-1.18a22 22 0 0 1-1.13 3h3.44c-.4-.87-.79-1.87-1.13-3"
+  ],
+  "credit": "Material Design Icons, Apache 2.0",
+  "href": "https://icon-sets.iconify.design/mdi/eiffel-tower/"
+ },
+ "photo": "/sandbox/img/building.jpg",
+ "credit": "Photo: Benh LIEU SONG, Public domain",
+ "creditUrl": "https://commons.wikimedia.org/wiki/File:Tour_Eiffel_Wikimedia_Commons_(cropped).jpg"
+}
