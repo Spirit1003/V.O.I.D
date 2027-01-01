@@ -194,7 +194,7 @@ export type VoiEvent =
   | { t: 'error'; code: ErrorCode; message: string }
   | { t: 'done'; ms: number }
 
-export type ErrorCode = 'no-key' | 'bad-key' | 'quota' | 'unrecognised' | 'unclear' | 'upstream' | 'bad-request'
+export type ErrorCode = 'no-key' | 'bad-key' | 'quota' | 'unrecognised' | 'unclear' | 'upstream' | 'bad-request' | 'online'
 
 export interface Health {
   vision: boolean

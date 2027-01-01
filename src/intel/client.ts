@@ -4,15 +4,20 @@ import type { Evidence } from '../vision/evidence.ts'
 import { cropForVision, type Subject } from '../vision/subject.ts'
 import type { Feed } from '../world/feed.ts'
 import type { Rect } from '../world/mapping.ts'
+import { ONLINE } from '../place.ts'
 
 type OnEvent = (event: VoiEvent) => void
 
+const NO_SERVER: Health = { vision: false, model: null, sentTo: null }
+const onlyInFull = (on: OnEvent) => fail(on, 'online', 'This online demo replays recordings. To look up anything else, run V.O.I.D on your own computer.')
+
 export const getHealth = (): Promise<Health> =>
-  fetch('/api/health').then((r) => r.json()).catch(() => ({ vision: false, model: null, sentTo: null }))
+  ONLINE ? Promise.resolve(NO_SERVER) : fetch('/api/health').then((r) => r.json()).catch(() => NO_SERVER)
 
 /** Asks what this is. The demo replays a recording and never touches the network. */
 export async function identify(subject: Subject, feed: Feed, mode: ModeId, on: OnEvent, signal: AbortSignal, more: Promise<Evidence[]> | null = null, seconds: number | null = null) {
   if (feed.kind === 'demo') return replay(subject, feed, on, signal)
+  if (ONLINE) return onlyInFull(on)
   const { image, area } = cropForVision(subject)
   // Other frames help, but nobody waits long for them.
   const others = more ? await Promise.race([more.catch(() => []), wait(MOST_WAIT, signal).then(() => [])]) : []
@@ -26,6 +31,7 @@ export async function identify(subject: Subject, feed: Feed, mode: ModeId, on: O
 
 /** Looks something up by name. No image is sent. */
 export async function explore(what: { name: string; category?: string; code?: string; mode?: ModeId; row?: string }, on: OnEvent, signal: AbortSignal) {
+  if (ONLINE) return onlyInFull(on)
   const query = new URLSearchParams(Object.entries(what).filter((e): e is [string, string] => !!e[1]))
   await read(await fetch(`/api/explore?${query}`, { signal }), on)
 }

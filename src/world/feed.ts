@@ -2,6 +2,7 @@ import type { Fact, VoiEvent } from '../../shared/types.ts'
 import type { Film } from '../media/film.ts'
 import type { Dataset } from '../sandbox/samples.ts'
 import type { Rect, Size } from './mapping.ts'
+import { recorded } from '../place.ts'
 
 interface Source {
   /** Tells two sources apart, also two of the same kind. */
@@ -129,7 +130,7 @@ function replayOf({ identity, facts, views, figure }: Dataset): VoiEvent[] {
 }
 
 async function openSampleScene(id: string): Promise<Feed> {
-  const data: Dataset = await fetch(`/sandbox/${id}.json`).then((r) => r.json())
+  const data: Dataset = await recorded(`sandbox/${id}.json`)
   const photo = await loadImage(data.photo!).catch(() => { throw new Error('This picture is on another site and could not be loaded. Check your connection.') })
   const { out, place } = widened(photo, data.crop ?? { x: 0, y: 0, w: 1, h: 1 }, id === 'album' || id === 'antique')
   const inFrame = (r: Rect): Rect => ({ x: place.x + r.x * place.w, y: place.y + r.y * place.h, w: r.w * place.w, h: r.h * place.h })
@@ -145,7 +146,7 @@ async function openSampleScene(id: string): Promise<Feed> {
 
 export async function openDemo(id: string): Promise<Feed> {
   if (id in SAMPLE_TARGETS) return openSampleScene(id)
-  const scene: DemoScene = await fetch(`/demo/${id}.json`).then((r) => r.json())
+  const scene: DemoScene = await recorded(`demo/${id}.json`)
   return { id, kind: 'demo', scene, element: await loadImage(scene.photo), stop: () => {} }
 }
 

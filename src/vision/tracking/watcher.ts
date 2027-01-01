@@ -5,6 +5,7 @@ import { Meter } from './meter.ts'
 import type { Seen, Wish } from './perception.ts'
 import { BUDGETS, type Effort, Governor } from './policy.ts'
 import type { Tracked } from './tracker.ts'
+import { home } from '../../place.ts'
 
 /** How far ahead of the last result a position may be guessed. Further, and a turn would be drawn wrong. */
 const AHEAD = 120
@@ -67,7 +68,7 @@ export class Watcher {
       this.#samples.clear()
     }
     this.#worker = worker
-    this.#ask({ t: 'start', base: location.origin })
+    this.#ask({ t: 'start', base: home() })
     return worker
   }
   #ask = (message: Ask, transfer: Transferable[] = []) => this.#worker?.postMessage(message, transfer)

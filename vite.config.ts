@@ -28,6 +28,8 @@ const mediapipe = (): Plugin => ({
 export default defineConfig(({ mode }) => {
   Object.assign(process.env, { ...loadEnv(mode, process.cwd(), ['GEMINI_', 'ANTHROPIC_', 'CLAUDE_', 'VISION_']), ...process.env })
   return {
+    // GitHub Pages serves a project from a folder with its name.
+    base: mode === 'pages' ? `${process.env.PAGES_BASE ?? '/V.O.I.D'}/` : '/',
     plugins: [react(), api(), mediapipe()],
     server: { port: Number(process.env.PORT || 5173) },
     worker: { format: 'es' },

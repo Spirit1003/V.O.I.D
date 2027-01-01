@@ -15,8 +15,9 @@
     "start": "node server/start.ts",
     "test": "vitest run",
     "typecheck": "tsc --noEmit",
-    "e2e": "vite build --logLevel warn && npm run build-sandbox && node e2e/run.mjs",
+    "e2e": "vite build --logLevel warn && npm run build-sandbox && npm run build-pages && node e2e/run.mjs",
     "build-sandbox": "vite build --mode sandbox --outDir dist-sandbox --logLevel warn",
+    "build-pages": "vite build --mode pages --outDir dist-pages --logLevel warn",
     "bench": "node e2e/bench.mjs",
     "record-demo": "node scripts/record-demo.ts",
     "record-samples": "node scripts/record-samples.ts"

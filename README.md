@@ -8,6 +8,10 @@ It is a prototype for augmented reality that runs in a browser today. The mouse 
 
 ## Try it
 
+**[Open the online demo](https://spirit1003.github.io/V.O.I.D/)** in Chrome or Edge on a computer. It has eleven pictures and all five modes, and nothing to install. Recognising your own things needs the full version below.
+
+### Run the full version
+
 You need [Node.js](https://nodejs.org) 22.18 or newer, and Chrome or Edge.
 
 ```
@@ -19,7 +23,7 @@ npm run dev
 
 Open http://localhost:5173, choose **Try the demo**, and rest the pointer on the object. The demo needs no key and no camera.
 
-### Recognise your own things
+#### Recognise your own things
 
 1. Create a free [Gemini key](https://aistudio.google.com/apikey), or use a paid [Claude key](https://platform.claude.com)
 2. Copy `.env.example` to `.env` and fill in `GEMINI_API_KEY` or `ANTHROPIC_API_KEY`
@@ -95,6 +99,7 @@ This is an experiment. Do not rely on it for safety, health or money.
 | `npm run typecheck`, `npm test` | Types and unit tests |
 | `npm run e2e` | Checks in installed Chrome, with a fake camera and a mock AI. Some need a connection |
 | `npm run sandbox` | The app with the research sandbox at `/sandbox` |
+| `npm run build-pages` | Build the online demo. GitHub publishes it by itself after each push to `main` |
 | `npm run bench` | Measure what following things costs on your computer |
 | `npm run record-demo`, `npm run record-samples` | Rebuild the recorded data from live sources |
 

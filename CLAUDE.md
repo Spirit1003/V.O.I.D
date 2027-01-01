@@ -10,13 +10,14 @@ V.O.I.D lets you look at an object through a camera (the mouse stands in for gaz
 npm run dev                                  # app and API in one process, http://localhost:5173 (PORT overrides)
 npm run sandbox                              # the same with the sandbox at /sandbox
 npm run build                                # typecheck, then build, without the sandbox
+npm run build-pages                          # the online demo for GitHub Pages, into dist-pages
 npm start                                    # serve dist/ and the API
 npm run typecheck                            # there is no linter
 npm test                                     # all unit tests
 npx vitest run tests/layout.test.ts          # one file
 npx vitest run -t "part of a test name"      # one test
 npm run e2e                                  # build the app and the sandbox, then all browser checks
-node e2e/run.mjs mirrored                    # browser checks whose name contains one of the texts; tests the existing dist/ and dist-sandbox/, so build both first
+node e2e/run.mjs mirrored                    # browser checks whose name contains one of the texts; tests the existing dist/, dist-sandbox/ and dist-pages/, so build all three first
 npm run bench                                # cost of following things, on real footage fetched into .cache/clips; name films or "memory"
 npm run record-demo                          # rebuild public/demo from live sources
 npm run record-samples -- [id ...]            # rebuild public/sandbox, all or only the samples named
@@ -68,6 +69,8 @@ client: merge by topic → compose facts → detect widgets → score → choose
 - `src/session.ts` owns all state for a look, with no DOM. Phases are `look`, `hold` and `known`. Leaving before confirmation aborts everything, including the request. Following an alternative pushes onto a trail so Esc can go back.
 - Identification starts at the lean-in, before confirmation, to hide model latency.
 - Demo mode replays recordings from `public/demo` through the same event path and never touches the network.
+
+- **Online demo** (`src/place.ts`, `--mode pages`, `.github/workflows/pages.yml`): static files under `/V.O.I.D/`, published on every push to `main`. `ONLINE` switches off everything that needs the server. Files from `public` always go through `local` or `recorded`, never a path that starts with `/`.
 
 ### How the interface adapts
 

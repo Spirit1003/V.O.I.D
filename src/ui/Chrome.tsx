@@ -6,6 +6,7 @@ import { SANDBOX } from '../sandbox/enabled.ts'
 import type { Look, Pick, Session } from '../session.ts'
 import type { Effort } from '../vision/tracking/policy.ts'
 import { DEMO_IDS, type Feed, type Imported, isImported, SAMPLE_IDS } from '../world/feed.ts'
+import { ONLINE } from '../place.ts'
 
 /** What happens between a look and a page, in order. */
 const PIPELINE = [
@@ -68,7 +69,10 @@ export function Start({ health, problem, opening, onCamera, onDemo, onFiles, onC
       </div>
       <p className="aside">You can also drop files anywhere on this page. They stay on this computer.</p>
       {problem && <p className="problem" role="alert">{problem}</p>}
-      {health && !health.vision && (
+      {ONLINE && (
+        <p className="aside">This online demo cuts out whatever you look at, but only knows its own eleven pictures. To recognise anything else, run it yourself: github.com/Spirit1003/V.O.I.D</p>
+      )}
+      {!ONLINE && health && !health.vision && (
         <p className="aside">No AI key is set, so the camera can isolate objects but you will have to name them. The demo needs no key.</p>
       )}
       <ol className="pipeline">
@@ -191,6 +195,7 @@ export function Controls({ feed, told, library, opening, onOpen, onFiles, onChoo
           : feed.kind === 'demo' ? `${rest} the ${feed.scene.label.toLowerCase()} and keep ${eyes ? 'looking' : 'it there'}.${more}`
           : mine && health?.vision ? `${rest} something and keep ${eyes ? 'looking' : 'it there'}.${more} The file stays here. Only the part you pick is sent to ${health.sentTo}.`
           : health?.vision ? `${rest} something and keep ${eyes ? 'looking' : 'it there'}.${more}`
+          : ONLINE ? `${rest} something to cut it out. Naming it needs the full version.`
           : `${rest} something. Without an AI key, you name it.`}
       </p>
       {feed.kind === 'demo' && <a className="photo-credit" data-ui href={feed.scene.creditUrl} target="_blank" rel="noreferrer">{feed.scene.credit}</a>}

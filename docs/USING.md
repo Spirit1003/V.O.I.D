@@ -71,6 +71,10 @@ It is experimental, and much less precise than a mouse. Files cannot be opened w
 
 It has eleven pictures and needs no key and no camera. It also works offline, except for the Kind of Blue sleeve, the songs, sounds and films, and some of the smaller pictures.
 
+### The online demo
+
+The [online demo](https://spirit1003.github.io/V.O.I.D/) has no server behind it. It replays the same eleven pictures, and cuts things out of your own camera picture, photos and films. It cannot name them, look up a name, or follow an alternative. Nothing you show it is uploaded.
+
 ## The sandbox
 
 The sandbox is for research and is not part of the normal build. Run `npm run sandbox` instead of `npm run dev`, then open `/sandbox`. Pick a sample object and look at it as anybody:

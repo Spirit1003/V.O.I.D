@@ -1,5 +1,7 @@
 import { spawn } from 'node:child_process'
-import { mkdirSync } from 'node:fs'
+import { createReadStream, existsSync, mkdirSync, statSync } from 'node:fs'
+import { createServer } from 'node:http'
+import path from 'node:path'
 import { chromium } from 'playwright-core'
 
 export const SHOTS = 'e2e/shots'
@@ -18,6 +20,20 @@ export async function startServer(port, env = {}) {
   }
   child.kill()
   throw new Error(`The server did not start.\n${log}`)
+}
+
+const TYPES = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.wasm': 'application/wasm', '.jpg': 'image/jpeg', '.png': 'image/png', '.woff2': 'font/woff2' }
+/** Serves files the way GitHub Pages does: from a folder, and with nothing else on the site. */
+export async function startPages(port, root = 'dist-pages', base = '/V.O.I.D/') {
+  const server = createServer((req, res) => {
+    const { pathname } = new URL(req.url, 'http://localhost')
+    const file = path.join(root, pathname === base ? 'index.html' : decodeURIComponent(pathname.slice(base.length)))
+    if (!pathname.startsWith(base) || !existsSync(file) || !statSync(file).isFile()) return void res.writeHead(404).end()
+    res.writeHead(200, { 'content-type': TYPES[path.extname(file)] ?? 'application/octet-stream' })
+    createReadStream(file).pipe(res)
+  })
+  await new Promise((r) => server.listen(port, '127.0.0.1', r))
+  return { url: `http://127.0.0.1:${port}${base}`, stop: () => server.close() }
 }
 
 export const launch = (args = []) =>

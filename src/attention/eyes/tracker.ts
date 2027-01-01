@@ -1,5 +1,6 @@
 import type { FaceLandmarker } from '@mediapipe/tasks-vision'
 import { type FaceReading, readFace } from './features.ts'
+import { local } from '../../place.ts'
 
 export interface TrackerState {
   status: 'off' | 'starting' | 'on' | 'failed'
@@ -14,9 +15,9 @@ let engine: Promise<FaceLandmarker> | null = null
 function loadEngine() {
   engine ??= (async () => {
     const { FaceLandmarker, FilesetResolver } = await import('@mediapipe/tasks-vision')
-    const files = await FilesetResolver.forVisionTasks('/mediapipe')
+    const files = await FilesetResolver.forVisionTasks(local('mediapipe'))
     const make = (delegate: 'GPU' | 'CPU') => FaceLandmarker.createFromOptions(files, {
-      baseOptions: { modelAssetPath: '/face_landmarker.task', delegate },
+      baseOptions: { modelAssetPath: local('face_landmarker.task'), delegate },
       runningMode: 'VIDEO', numFaces: 1, outputFaceBlendshapes: true, outputFacialTransformationMatrixes: true,
     })
     return make('GPU').catch(() => make('CPU'))

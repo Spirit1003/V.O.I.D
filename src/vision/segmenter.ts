@@ -1,6 +1,7 @@
 import type { InteractiveSegmenter } from '@mediapipe/tasks-vision'
 import type { Point } from '../world/mapping.ts'
 import type { Mask } from './outline.ts'
+import { local } from '../place.ts'
 
 /** Plenty for a clean edge, and it keeps the copy to the GPU small. */
 const INPUT = 768
@@ -15,11 +16,11 @@ let engine: Promise<InteractiveSegmenter | null> | null = null
 export function loadSegmenter() {
   engine ??= (async () => {
     const { FilesetResolver, InteractiveSegmenter } = await import('@mediapipe/tasks-vision')
-    const files = await FilesetResolver.forVisionTasks('/mediapipe')
+    const files = await FilesetResolver.forVisionTasks(local('mediapipe'))
     for (const delegate of ['GPU', 'CPU'] as const) {
       try {
         const made = await InteractiveSegmenter.createFromOptions(files, {
-          baseOptions: { modelAssetPath: '/magic_touch.tflite', delegate },
+          baseOptions: { modelAssetPath: local('magic_touch.tflite'), delegate },
           outputConfidenceMasks: true,
           outputCategoryMask: false,
         })

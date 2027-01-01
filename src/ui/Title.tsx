@@ -1,6 +1,7 @@
 import { type FormEvent, useState } from 'react'
 import type { CSSProperties, ReactNode } from 'react'
 import type { Look, Session } from '../session.ts'
+import { ONLINE } from '../place.ts'
 
 /** The name, how sure it is, and a way to put it right. */
 export function Title({ look: { identity, error, subject, done, recalled }, session, width, onAgain, children }: { look: Look; session: Pick<Session, 'explore'>; width: number; onAgain?: () => void; children?: ReactNode }) {
@@ -10,8 +11,8 @@ export function Title({ look: { identity, error, subject, done, recalled }, sess
       <div aria-live="polite">
         <h2 className="name waiting">{error ? headline(error.code) : done ? 'Nothing found' : 'Recognising'}</h2>
         {error && <p className="kind">{error.message}</p>}
-        {(error || done) && onAgain && <p className="correct" data-ui><button type="button" onClick={onAgain}>Ask again</button></p>}
-        {(error || done) && <NameIt session={session} label="What is it?" />}
+        {(error || done) && onAgain && !ONLINE && <p className="correct" data-ui><button type="button" onClick={onAgain}>Ask again</button></p>}
+        {(error || done) && !ONLINE && <NameIt session={session} label="What is it?" />}
       </div>
     )
   }
@@ -35,7 +36,7 @@ export function Title({ look: { identity, error, subject, done, recalled }, sess
       )}
       {!check && unsure && subject?.poor && <p className="check">The picture is not clear. Hold it closer and still, then look again.</p>}
       {children}
-      <div data-ui className="correct">
+      {!ONLINE && <div data-ui className="correct">
         {correcting ? (
           <>
             {couldAlsoBe.length > 0 && (
@@ -49,13 +50,13 @@ export function Title({ look: { identity, error, subject, done, recalled }, sess
             {done && onAgain && <button type="button" onClick={onAgain}>{recalled ? 'Remembered. Ask again' : 'Ask again'}</button>}
           </p>
         )}
-      </div>
+      </div>}
     </div>
   )
 }
 
 const headline = (code: string) =>
-  ({ 'no-key': 'Not named yet', 'bad-key': 'Key not accepted', quota: 'Out of free looks', unclear: 'No clear object', unrecognised: 'Not recognised' })[code] ?? 'No answer'
+  ({ online: 'Only in the full version', 'no-key': 'Not named yet', 'bad-key': 'Key not accepted', quota: 'Out of free looks', unclear: 'No clear object', unrecognised: 'Not recognised' })[code] ?? 'No answer'
 
 export function NameIt({ session, label, focus }: { session: Pick<Session, 'explore'>; label: string; focus?: boolean }) {
   const [name, setName] = useState('')

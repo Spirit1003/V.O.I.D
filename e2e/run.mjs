@@ -3,7 +3,7 @@
 import assert from 'node:assert/strict'
 import { copyFileSync, readdirSync, readFileSync } from 'node:fs'
 import path from 'node:path'
-import { gazeAt, launch, open, phase, SHOTS, startServer, warm } from './lib.mjs'
+import { gazeAt, launch, open, phase, SHOTS, startPages, startServer, warm } from './lib.mjs'
 import { startMockGemini } from './mock-gemini.mjs'
 
 const MOKA = [720, 420]
@@ -14,7 +14,7 @@ const gemini = await startMockGemini()
 // Set even when empty, so that no real key in .env is ever used.
 const none = { GEMINI_API_KEY: '', ANTHROPIC_API_KEY: '', VISION_PROVIDER: '' }
 const mock = { ...none, GEMINI_API_KEY: 'test-key', GEMINI_BASE_URL: gemini.base }
-const [plain, keyed, mistaken, angry, blurred, lab] = await Promise.all([
+const [plain, keyed, mistaken, angry, blurred, lab, online] = await Promise.all([
   startServer(5341, none),
   startServer(5342, { ...mock, GEMINI_MODELS: 'busy,steady', GEMINI_CHECK_MODELS: 'steady' }),
   startServer(5343, { ...mock, GEMINI_MODELS: 'wrong', GEMINI_CHECK_MODELS: 'wrong' }),
@@ -22,6 +22,7 @@ const [plain, keyed, mistaken, angry, blurred, lab] = await Promise.all([
   startServer(5345, { ...mock, GEMINI_MODELS: 'blur' }),
   // The research build. The others serve what people get.
   startServer(5346, { ...none, DIST: 'dist-sandbox' }),
+  startPages(5347),
 ])
 const camera = ['--use-fake-ui-for-media-stream', '--use-fake-device-for-media-stream', `--use-file-for-fake-video-capture=${video}`]
 const [browser, withCamera] = await Promise.all([launch(), launch(camera)])
@@ -361,6 +362,35 @@ const checks = {
     await page.screenshot({ path: `${SHOTS}/record-playing.png` })
     await song.click()
     assert.equal(await page.locator('.songs .playing').count(), 0, 'choosing it again stops it')
+    return page
+  },
+  async 'online demo: works from a folder, asks no server, and says what it cannot do'() {
+    const page = await open(browser, 'about:blank')
+    const astray = []
+    page.on('response', (r) => r.url().startsWith('http://127.0.0.1') && (r.status() >= 400 || !r.url().startsWith(online.url)) && astray.push(`${r.status()} ${r.url()}`))
+    await page.goto(online.url)
+    assert.equal(await warm(page), true, 'the segmenter should load')
+    await page.getByText('only knows its own eleven pictures').waitFor()
+    await page.getByRole('button', { name: 'Try the demo' }).click()
+    for (const [label, name] of [['Red fox', 'Red fox'], ['Wolf', 'Wolf'], ['Moka pot', 'Moka pot']]) {
+      await page.getByRole('button', { name: label, exact: true }).click()
+      await page.waitForTimeout(300)
+      await look(page, MOKA)
+      assert.equal(await page.locator('.name').textContent(), name)
+      assert.equal(await page.getByRole('button', { name: 'Not this?' }).count(), 0, 'no name can be looked up')
+      if (label !== 'Moka pot') await page.keyboard.press('Escape')
+    }
+    await page.screenshot({ path: `${SHOTS}/online.png` })
+    await page.locator('[data-fact^="peer:"]:not([inert] *)').first().click()
+    await page.getByText('Only in the full version').waitFor({ timeout: 4000 })
+    assert.equal(await page.locator('.name-it').count(), 0)
+    await page.keyboard.press('Escape')
+    await page.getByText('Alfonso Bialetti').first().waitFor({ timeout: 3000 })
+    await page.keyboard.press('Escape')
+    // The worker finds its own files too.
+    await page.locator('input[type=file]').first().setInputFiles(CROSSING)
+    await page.waitForFunction(() => document.documentElement.dataset.watcher === 'ready', null, { timeout: 30_000 })
+    assert.deepEqual(astray, [], 'nothing is asked for outside the folder')
     return page
   },
   async 'demo: works with no connection'() {
@@ -1046,6 +1076,6 @@ await Promise.all([worker(), worker(), worker()])
 queue = alone
 await worker()
 await Promise.all([browser.close(), withCamera.close()])
-for (const s of [plain, keyed, mistaken, angry, blurred, lab, gemini]) s.stop()
+for (const s of [plain, keyed, mistaken, angry, blurred, lab, online, gemini]) s.stop()
 console.log(failed ? `${failed} failed` : 'all passed')
 process.exit(failed ? 1 : 0)

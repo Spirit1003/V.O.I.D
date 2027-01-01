@@ -4,6 +4,7 @@ import { load, save } from '../intel/setup.ts'
 import type { Look } from '../session.ts'
 import { thumbnail } from '../vision/subject.ts'
 import { type Dataset, SAMPLES } from './samples.ts'
+import { recorded } from '../place.ts'
 
 const KEY = 'void.sandbox.frozen'
 /** Browsers give a site about 5 MB, and each picture takes some of it. */
@@ -56,7 +57,7 @@ export async function openSample(id: string): Promise<Dataset> {
   const own = frozen().find((d) => d.id === id)
   if (own) return own
   if (!SAMPLES.some(([s]) => s === id)) throw new Error('This dataset no longer exists.')
-  const found = readDataset(await fetch(`/sandbox/${id}.json`).then((r) => r.json()).catch(() => null))
+  const found = readDataset(await recorded(`sandbox/${id}.json`).catch(() => null))
   if (!found) throw new Error(`The sample "${id}" could not be read.`)
   return found
 }
